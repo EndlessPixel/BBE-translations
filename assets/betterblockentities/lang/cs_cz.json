@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Obecné",
+  "bbe.config.sodium.pagetext.optimizations" : "Optimalizace",
+  "bbe.config.sodium.pagetext.animations" : "Animace",
+  "bbe.config.sodium.pagetext.advanced" : "Rozšířené",
+
+  "bbe.config.storage.main.optimize.master" : "Povolit BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Slouží k zapnutí nebo vypnutí BBE a všech jeho optimalizací",
+
+  "bbe.config.storage.main.misc.shademode" : "Režim stínování",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Vyberte metodu stínování pro blokové entity optimalizované pomocí BBE. Sodium může vypadat lépe, protože aplikuje ambientní okluzi a lightmapy na každý roh místo na každou plochu, ale může způsobit výrazný rozdíl při přechodu blokových entit mezi vykreslováním Vanilla a Sodium.",
+
+  "bbe.config.storage.main.optimize.chest" : "Optimalizovat truhlu",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Slouží k zapnutí nebo vypnutí optimalizace truhel",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Optimalizovat Shulkerovu krabici",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Slouží k zapnutí nebo vypnutí optimalizace Shulkerových krabic",
+
+  "bbe.config.storage.main.optimize.sign" : "Optimalizovat ceduli",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Slouží k zapnutí nebo vypnutí optimalizace cedulí",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Optimalizovat zdobený hrnec",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Slouží k zapnutí nebo vypnutí optimalizace zdobených hrnců",
+
+  "bbe.config.storage.main.optimize.banner" : "Optimalizovat prapor",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Slouží k zapnutí nebo vypnutí optimalizace praporů",
+
+  "bbe.config.storage.main.optimize.bell" :  "Optimalizovat zvon",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Slouží k zapnutí nebo vypnutí optimalizace zvonů",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Optimalizovat sochu měděného golema",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Slouží k zapnutí nebo vypnutí optimalizace sochy měděného golema",
+
+  "bbe.config.storage.main.optimize.shelf" : "Optimalizovat polici",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Slouží k zapnutí nebo vypnutí optimalizace polic",
+
+  "bbe.config.storage.main.optimize.campfire" : "Optimalizovat ohníček",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Slouží k zapnutí nebo vypnutí optimalizace ohníčků",
+
+  "bbe.config.storage.main.optimize.lectern" : "Optimalizovat čtecí pult",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Slouží k zapnutí nebo vypnutí optimalizace čtecích pultů",
+
+  "bbe.config.storage.main.animation.chest" : "Animovat truhlu",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Slouží k zapnutí nebo vypnutí animace truhel",
+
+  "bbe.config.storage.main.animation.shulker" : "Animovat Shulkerovu krabici",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Slouží k zapnutí nebo vypnutí animace Shulkerových krabic",
+
+  "bbe.config.storage.main.animation.bell" : "Animovat zvon",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Slouží k zapnutí nebo vypnutí animace zvonů",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Animovat zdobený hrnec",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Slouží k zapnutí nebo vypnutí animace zdobených hrnců",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Grafika praporu",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Určuje, ve kterém renderovacím passu mají být prapory vykresleny (Rychlé = výřez, Fancy = průhledné)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Vánoční truhla",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Slouží k zapnutí nebo vypnutí vánočních textur truhel",
+
+  "bbe.config.storage.main.misc.render_passes" : "Další renderovací passy",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Určuje, kolik dalších passů ponechat blokovou entitu v animovaném stavu po dokončení animace",
+
+  "bbe.config.storage.main.misc.sign_text" : "Text cedule",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Slouží k zapnutí nebo vypnutí vykreslení textu cedulí",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Vzdálenost vykreslení textu cedule",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Určuje, v jaké vzdálenosti (v blocích) začít vykreslovat text cedule",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Ořez textu cedule",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Přeskočí vykreslení textu na neviditelné straně. Slouží k zapnutí nebo vypnutí ořezu zadních ploch textu cedule",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Plánovač aktualizací",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Určuje, který plánovač použít. Inteligentní aktualizuje blokové entity podle několika faktorů, jako je viditelnost (bez přímých aktualizací), zatímco Rychlý aktualizuje okamžitě",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Tato možnost není dostupná, protože byl detekován nekompatibilní mod!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Rychlý",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Inteligentní",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Rychlý",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fancy",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Pozice praporu",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Otočí plátno/prapor do předem nastavené polohy"
+}

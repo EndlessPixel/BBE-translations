@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Generale",
+  "bbe.config.sodium.pagetext.optimizations" : "Ottimizzazioni",
+  "bbe.config.sodium.pagetext.animations" : "Animazioni",
+  "bbe.config.sodium.pagetext.advanced" : "Avanzate",
+
+  "bbe.config.storage.main.optimize.master" : "Abilita BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Usato per attivare o disattivare BBE e tutte le sue ottimizzazioni",
+
+  "bbe.config.storage.main.misc.shademode" : "Modalità di ombreggiatura",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Scegli il metodo di ombreggiatura da usare per le entità blocco ottimizzate da BBE. Sodium può sembrare migliore perché applica l'occlusione ambientale e le lightmap per angolo invece che per faccia, ma può causare una differenza evidente quando le entità blocco passano dal rendering Vanilla a quello Sodium.",
+
+  "bbe.config.storage.main.optimize.chest" : "Ottimizza baul",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Usato per attivare o disattivare l'ottimizzazione dei bauli",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Ottimizza scatola Shulker",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Usato per attivare o disattivare l'ottimizzazione delle scatole Shulker",
+
+  "bbe.config.storage.main.optimize.sign" : "Ottimizza cartello",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Usato per attivare o disattivare l'ottimizzazione dei cartelli",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Ottimizza vaso decorato",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Usato per attivare o disattivare l'ottimizzazione dei vasi decorati",
+
+  "bbe.config.storage.main.optimize.banner" : "Ottimizza bandiera",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Usato per attivare o disattivare l'ottimizzazione delle bandiere",
+
+  "bbe.config.storage.main.optimize.bell" :  "Ottimizza campana",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Usato per attivare o disattivare l'ottimizzazione delle campane",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Ottimizza statua del golem di rame",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Usato per attivare o disattivare l'ottimizzazione della statua del golem di rame",
+
+  "bbe.config.storage.main.optimize.shelf" : "Ottimizza mensola",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Usato per attivare o disattivare l'ottimizzazione delle mensole",
+
+  "bbe.config.storage.main.optimize.campfire" : "Ottimizza falò",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Usato per attivare o disattivare l'ottimizzazione dei falò",
+
+  "bbe.config.storage.main.optimize.lectern" : "Ottimizza leggio",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Usato per attivare o disattivare l'ottimizzazione dei leggii",
+
+  "bbe.config.storage.main.animation.chest" : "Anima baul",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Usato per attivare o disattivare l'animazione dei bauli",
+
+  "bbe.config.storage.main.animation.shulker" : "Anima scatola Shulker",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Usato per attivare o disattivare l'animazione delle scatole Shulker",
+
+  "bbe.config.storage.main.animation.bell" : "Anima campana",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Usato per attivare o disattivare l'animazione delle campane",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Anima vaso decorato",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Usato per attivare o disattivare l'animazione dei vasi decorati",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Grafica della bandiera",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Decide in quale passaggio di rendering disegnare le bandiere (Veloce = ritaglio, Fancy = trasparente)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Baul di Natale",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Usato per attivare o disattivare le texture natalizie dei bauli",
+
+  "bbe.config.storage.main.misc.render_passes" : "Passaggi di rendering extra",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Decide quanti passaggi extra mantenere un'entità blocco nello stato animato dopo la fine dell'animazione",
+
+  "bbe.config.storage.main.misc.sign_text" : "Testo del cartello",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Usato per attivare o disattivare il rendering del testo dei cartelli",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Distanza di rendering del testo del cartello",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Decide a quale distanza (in blocchi) iniziare a disegnare il testo del cartello",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Culling del testo del cartello",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Salta il disegno del testo sul lato non visibile. Usato per attivare o disattivare il culling delle facce posteriori del testo del cartello",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Pianificatore di aggiornamenti",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Decide quale pianificatore usare. Intelligente aggiorna le entità blocco in base a diversi fattori come la visibilità (nessun aggiornamento diretto), mentre Veloce aggiorna subito",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Questa opzione non è disponibile perché è stato rilevato un mod incompatibile!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Veloce",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Intelligente",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Veloce",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fancy",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Posizione della bandiera",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Ruota la tela/la bandiera in una posizione preimpostata"
+}

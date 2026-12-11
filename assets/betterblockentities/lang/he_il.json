@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "כללי",
+  "bbe.config.sodium.pagetext.optimizations" : "אופטימיזציות",
+  "bbe.config.sodium.pagetext.animations" : "אנימציות",
+  "bbe.config.sodium.pagetext.advanced" : "מתקדם",
+
+  "bbe.config.storage.main.optimize.master" : "הפעלת BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "משמש להפעלה או כיבוי של BBE וכל האופטימיזציות שלו",
+
+  "bbe.config.storage.main.misc.shademode" : "מצב הצללה",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "בחר את שיטת ההצללה עבור ישויות בלוק שמוטבו על ידי BBE. Sodium עשוי להיראות טוב יותר מכיוון שהוא מחיל אוקלוזיה סביבתית ומפות אור לפינה במקום לפנים, אך עלול לגרום להבדל ברור כאשר ישויות הבלוק עוברות בין רינדור Vanilla ל-Sodium.",
+
+  "bbe.config.storage.main.optimize.chest" : "מיטוב תיבה",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "משמש להפעלה או כיבוי של מיטוב התיבות",
+
+  "bbe.config.storage.main.optimize.shulker" :  "מיטוב תיבת שולקר",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "משמש להפעלה או כיבוי של מיטוב תיבות השולקר",
+
+  "bbe.config.storage.main.optimize.sign" : "מיטוב שלט",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "משמש להפעלה או כיבוי של מיטוב השלטים",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "מיטוב עציץ מעוטר",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "משמש להפעלה או כיבוי של מיטוב העציצים המעוטרים",
+
+  "bbe.config.storage.main.optimize.banner" : "מיטוב דגל",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "משמש להפעלה או כיבוי של מיטוב הדגלים",
+
+  "bbe.config.storage.main.optimize.bell" :  "מיטוב פעמון",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "משמש להפעלה או כיבוי של מיטוב הפעמונים",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "מיטוב פסל גולם נחושת",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "משמש להפעלה או כיבוי של מיטוב פסל גולם הנחושת",
+
+  "bbe.config.storage.main.optimize.shelf" : "מיטוב מדף",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "משמש להפעלה או כיבוי של מיטוב המדפים",
+
+  "bbe.config.storage.main.optimize.campfire" : "מיטוב מדורה",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "משמש להפעלה או כיבוי של מיטוב המדורות",
+
+  "bbe.config.storage.main.optimize.lectern" : "מיטוב דוכן קריאה",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "משמש להפעלה או כיבוי של מיטוב דוכני הקריאה",
+
+  "bbe.config.storage.main.animation.chest" : "הנפת תיבה",
+  "bbe.config.storage.main.animation.chest.tooltip" : "משמש להפעלה או כיבוי של הנפת התיבות",
+
+  "bbe.config.storage.main.animation.shulker" : "הנפת תיבת שולקר",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "משמש להפעלה או כיבוי של הנפת תיבות השולקר",
+
+  "bbe.config.storage.main.animation.bell" : "הנפת פעמון",
+  "bbe.config.storage.main.animation.bell.tooltip" : "משמש להפעלה או כיבוי של הנפת הפעמונים",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "הנפת עציץ מעוטר",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "משמש להפעלה או כיבוי של הנפת העציצים המעוטרים",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "גרפיקת דגל",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "קובע באיזה מעבר רינדור יש לצייר דגלים (מהיר = חיתוך, Fancy = שקוף למחצה)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "תיבת חג המולד",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "משמש להפעלה או כיבוי של מרקמי חג המולד לתיבות",
+
+  "bbe.config.storage.main.misc.render_passes" : "מעברי רינדור נוספים",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "קובע כמה מעברים נוספים להשאיר ישות בלוק במצב אנימציה לאחר סיום האנימציה",
+
+  "bbe.config.storage.main.misc.sign_text" : "טקסט על שלט",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "משמש להפעלה או כיבוי של רינדור טקסט השלטים",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "מרחק רינדור של טקסט השלט",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "קובע באיזה מרחק (בבלוקים) להתחיל לרנדר את טקסט השלט",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "הסרת טקסט השלט",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "מדלג על רינדור הטקסט בצד שאינו נראה. משמש להפעלה או כיבוי של הסרת הפנים האחוריות של טקסט השלט",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "מתזמן עדכונים",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "קובע איזה מתזמן להשתמש. חכם מעדכן ישויות בלוק לפי גורמים רבים כמו נראות (ללא עדכונים ישירים), בעוד מהיר מעדכן מיד",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "האפשרות אינה זמינה מכיוון שנמצא מוד לא תואם!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "מהיר",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "חכם",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "מהיר",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fancy",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "תנוחת דגל",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "מסובב את הבד/הדגל למצב שנקבע מראש"
+}

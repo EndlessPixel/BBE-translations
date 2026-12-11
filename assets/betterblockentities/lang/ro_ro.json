@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "General",
+  "bbe.config.sodium.pagetext.optimizations" : "Optimizări",
+  "bbe.config.sodium.pagetext.animations" : "Animații",
+  "bbe.config.sodium.pagetext.advanced" : "Avansat",
+
+  "bbe.config.storage.main.optimize.master" : "Activează BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Folosit pentru a activa sau dezactiva BBE și toate optimizările sale",
+
+  "bbe.config.storage.main.misc.shademode" : "Mod de umbrire",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Alege metoda de umbrire pentru entitățile bloc optimizate de BBE. Sodium poate arăta mai bine deoarece aplică ocluziunea ambientală și hărțile de lumină per colț în loc de per față, dar poate provoca o diferență vizibilă când entitățile bloc trec între randarea Vanilla și cea Sodium.",
+
+  "bbe.config.storage.main.optimize.chest" : "Optimizează cufărul",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Folosit pentru a activa sau dezactiva optimizarea cufărului",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Optimizează cutia Shulker",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Folosit pentru a activa sau dezactiva optimizarea cutiilor Shulker",
+
+  "bbe.config.storage.main.optimize.sign" : "Optimizează placa",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Folosit pentru a activa sau dezactiva optimizarea plăcilor",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Optimizează oala decorată",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Folosit pentru a activa sau dezactiva optimizarea oalelor decorate",
+
+  "bbe.config.storage.main.optimize.banner" : "Optimizează steagul",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Folosit pentru a activa sau dezactiva optimizarea steagurilor",
+
+  "bbe.config.storage.main.optimize.bell" :  "Optimizează clopotul",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Folosit pentru a activa sau dezactiva optimizarea clopotelor",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Optimizează statuia golemului de cupru",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Folosit pentru a activa sau dezactiva optimizarea statuii golemului de cupru",
+
+  "bbe.config.storage.main.optimize.shelf" : "Optimizează raftul",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Folosit pentru a activa sau dezactiva optimizarea rafturilor",
+
+  "bbe.config.storage.main.optimize.campfire" : "Optimizează focul de tabără",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Folosit pentru a activa sau dezactiva optimizarea focurilor de tabără",
+
+  "bbe.config.storage.main.optimize.lectern" : "Optimizează pupitrul",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Folosit pentru a activa sau dezactiva optimizarea pupitrelor",
+
+  "bbe.config.storage.main.animation.chest" : "Animează cufărul",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Folosit pentru a activa sau dezactiva animația cufărului",
+
+  "bbe.config.storage.main.animation.shulker" : "Animează cutia Shulker",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Folosit pentru a activa sau dezactiva animația cutiilor Shulker",
+
+  "bbe.config.storage.main.animation.bell" : "Animează clopotul",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Folosit pentru a activa sau dezactiva animația clopotelor",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Animează oala decorată",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Folosit pentru a activa sau dezactiva animația oalelor decorate",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Grafica steagului",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Decide în ce pas de randare trebuie desenate steagurile (Rapid = decupare, Fancy = semitransparent)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Cufăr de Crăciun",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Folosit pentru a activa sau dezactiva texturile de Crăciun ale cufărului",
+
+  "bbe.config.storage.main.misc.render_passes" : "Pași de randare suplimentari",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Decide câți pași suplimentari păstrează o entitate bloc în stare animată după terminarea animației",
+
+  "bbe.config.storage.main.misc.sign_text" : "Textul plăcii",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Folosit pentru a activa sau dezactiva randarea textului plăcii",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Distanța de randare a textului plăcii",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Decide la ce distanță (în blocuri) începe randarea textului plăcii",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Eliminarea textului plăcii",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Omite randarea textului pe partea care nu este vizibilă. Folosit pentru a activa sau dezactiva eliminarea fețelor din spate ale textului plăcii",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Planificator de actualizări",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Decide ce planificator se folosește. Inteligent actualizează entitățile bloc pe baza mai multor factori precum vizibilitatea (fără actualizări directe), în timp ce Rapid actualizează imediat",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Această opțiune nu este disponibilă deoarece a fost detectat un mod incompatibil!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Rapid",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Inteligent",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Rapid",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fancy",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Poziția steagului",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Rotește pânza/steagul într-o poziție prestabilită"
+}

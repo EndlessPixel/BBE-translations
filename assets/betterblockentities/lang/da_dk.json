@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Generelt",
+  "bbe.config.sodium.pagetext.optimizations" : "Optimeringer",
+  "bbe.config.sodium.pagetext.animations" : "Animationer",
+  "bbe.config.sodium.pagetext.advanced" : "Avanceret",
+
+  "bbe.config.storage.main.optimize.master" : "Aktivér BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Bruges til at slå BBE og alle dets optimeringer til eller fra",
+
+  "bbe.config.storage.main.misc.shademode" : "Skyggemodus",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Vælg hvilken skyggeomethode der skal bruges til BBE-optimerede blokentiteter. Sodium kan se bedre ud, fordi det anvender omgivelsesokklusion og lyskort pr. hjørne i stedet for pr. flade, men det kan give en tydelig forskel, når blokentiteter skifter mellem Vanilla- og Sodium-rendering.",
+
+  "bbe.config.storage.main.optimize.chest" : "Optimer kiste",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Bruges til at slå optimering af kister til eller fra",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Optimer shulkerkasse",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Bruges til at slå optimering af shulkerkasser til eller fra",
+
+  "bbe.config.storage.main.optimize.sign" : "Optimer skilt",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Bruges til at slå optimering af skilte til eller fra",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Optimer dekoreret krukke",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Bruges til at slå optimering af dekorerede krukker til eller fra",
+
+  "bbe.config.storage.main.optimize.banner" : "Optimer banner",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Bruges til at slå optimering af bannere til eller fra",
+
+  "bbe.config.storage.main.optimize.bell" :  "Optimer klokke",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Bruges til at slå optimering af klokker til eller fra",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Optimer kobbergolemstatue",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Bruges til at slå optimering af kobbergolemstatuen til eller fra",
+
+  "bbe.config.storage.main.optimize.shelf" : "Optimer hylde",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Bruges til at slå optimering af hylder til eller fra",
+
+  "bbe.config.storage.main.optimize.campfire" : "Optimer lejrbål",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Bruges til at slå optimering af lejrbål til eller fra",
+
+  "bbe.config.storage.main.optimize.lectern" : "Optimer læsepult",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Bruges til at slå optimering af læsepulte til eller fra",
+
+  "bbe.config.storage.main.animation.chest" : "Animér kiste",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Bruges til at slå animation af kister til eller fra",
+
+  "bbe.config.storage.main.animation.shulker" : "Animér shulkerkasse",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Bruges til at slå animation af shulkerkasser til eller fra",
+
+  "bbe.config.storage.main.animation.bell" : "Animér klokke",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Bruges til at slå animation af klokker til eller fra",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Animér dekoreret krukke",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Bruges til at slå animation af dekorerede krukker til eller fra",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Bannergrafik",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Bestemmer hvilket renderpass bannere skal tegnes i (Hurtig = udskæring, Fancy = halvgennemsigtig)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Julekiste",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Bruges til at slå juleteksturer for kister til eller fra",
+
+  "bbe.config.storage.main.misc.render_passes" : "Ekstra renderpass",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Bestemmer hvor mange ekstra pass en blokentitet skal holdes i animeret tilstand efter animationen er slut",
+
+  "bbe.config.storage.main.misc.sign_text" : "Skilttekst",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Bruges til at slå gengivelse af skilttekst til eller fra",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Skilttekst-renderafstand",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Bestemmer hvilken afstand (i blokke) skilttekst begynder at blive gengivet på",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Skilttekst-frasortering",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Springer over gengivelse af tekst på den side, der ikke er synlig. Bruges til at slå bagsidefrasortering af skilttekst til eller fra",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Opdateringsplanlægger",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Bestemmer hvilken planlægger der bruges. Smart opdaterer blokentiteter baseret på flere faktorer som synlighed (ingen direkte opdateringer), mens Hurtig opdaterer med det samme",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Denne indstilling er ikke tilgængelig, fordi en inkompatibel mod blev fundet!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Hurtig",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Smart",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Hurtig",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fancy",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Bannerpose",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Drejer bannerlærredet/flaget til en forudindstillet position"
+}

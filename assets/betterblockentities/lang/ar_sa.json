@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "عام",
+  "bbe.config.sodium.pagetext.optimizations" : "التحسينات",
+  "bbe.config.sodium.pagetext.animations" : "الرسوم المتحركة",
+  "bbe.config.sodium.pagetext.advanced" : "متقدم",
+
+  "bbe.config.storage.main.optimize.master" : "تفعيل BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "يُستخدم لتشغيل BBE وجميع تحسيناته أو إيقافها",
+
+  "bbe.config.storage.main.misc.shademode" : "وضع التظليل",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "اختر طريقة التظليل المستخدمة لكيانات الكتل المحسّنة بواسطة BBE. قد يبدو Sodium أفضل لأنه يطبق انسداد الإضاءة المحيطة وخرائط الإضاءة لكل ركن بدلًا من كل وجه، لكنه قد يسبب فرقًا واضحًا عندما تنتقل كيانات الكتل بين عرض Vanilla وعرض Sodium.",
+
+  "bbe.config.storage.main.optimize.chest" : "تحسين الصندوق",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "يُستخدم لتشغيل تحسين الصناديق أو إيقافه",
+
+  "bbe.config.storage.main.optimize.shulker" :  "تحسين صندوق الشولكر",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "يُستخدم لتشغيل تحسين صناديق الشولكر أو إيقافه",
+
+  "bbe.config.storage.main.optimize.sign" : "تحسين اللافتة",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "يُستخدم لتشغيل تحسين اللافتات أو إيقافه",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "تحسين الإناء المزخرف",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "يُستخدم لتشغيل تحسين الأواني المزخرفة أو إيقافه",
+
+  "bbe.config.storage.main.optimize.banner" : "تحسين الراية",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "يُستخدم لتشغيل تحسين الرايات أو إيقافه",
+
+  "bbe.config.storage.main.optimize.bell" :  "تحسين الجرس",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "يُستخدم لتشغيل تحسين الأجراس أو إيقافه",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "تحسين تمثال غولم النحاس",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "يُستخدم لتشغيل تحسين تمثال غولم النحاس أو إيقافه",
+
+  "bbe.config.storage.main.optimize.shelf" : "تحسين الرف",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "يُستخدم لتشغيل تحسين الأرفف أو إيقافه",
+
+  "bbe.config.storage.main.optimize.campfire" : "تحسين نار المخيم",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "يُستخدم لتشغيل تحسين نيران المخيم أو إيقافه",
+
+  "bbe.config.storage.main.optimize.lectern" : "تحسين المنصة",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "يُستخدم لتشغيل تحسين المنصات أو إيقافه",
+
+  "bbe.config.storage.main.animation.chest" : "تحريك الصندوق",
+  "bbe.config.storage.main.animation.chest.tooltip" : "يُستخدم لتشغيل حركة الصناديق أو إيقافها",
+
+  "bbe.config.storage.main.animation.shulker" : "تحريك صندوق الشولكر",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "يُستخدم لتشغيل حركة صناديق الشولكر أو إيقافها",
+
+  "bbe.config.storage.main.animation.bell" : "تحريك الجرس",
+  "bbe.config.storage.main.animation.bell.tooltip" : "يُستخدم لتشغيل حركة الأجراس أو إيقافها",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "تحريك الإناء المزخرف",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "يُستخدم لتشغيل حركة الأواني المزخرفة أو إيقافها",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "رسوم الراية",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "يحدد تمرير العرض الذي يجب رسم الرايات فيه (سريع = قص، أنيق = شفاف)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "صندوق عيد الميلاد",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "يُستخدم لتشغيل ملمس عيد الميلاد للصناديق أو إيقافه",
+
+  "bbe.config.storage.main.misc.render_passes" : "تمريرات عرض إضافية",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "يحدد عدد تمريرات العرض الإضافية التي تُبقي كيان الكتلة في حالة الحركة بعد انتهائها",
+
+  "bbe.config.storage.main.misc.sign_text" : "نص اللافتة",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "يُستخدم لتشغيل عرض نص اللافتات أو إيقافه",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "مسافة عرض نص اللافتة",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "يحدد المسافة (بالكتل) التي يبدأ عندها عرض نص اللافتة",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "إزالة نص اللافتة",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "يتخطى عرض النص على الجانب غير المرئي. يُستخدم لتشغيل إزالة الوجوه الخلفية لنص اللافتة أو إيقافها",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "جدولة التحديثات",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "يحدد جدول التحديثات المستخدم. ذكي يحدّث كيانات الكتل بناءً على عوامل عدة مثل الرؤية (بدون تحديثات مباشرة)، بينما سريع يحدّث فورًا",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "هذا الخيار غير متاح لأنه تم اكتشاف تعديل غير متوافق!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "سريع",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "ذكي",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "سريع",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "أنيق",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "وضعية الراية",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "يدير قماش الراية/علمها إلى وضع محدد مسبقًا"
+}

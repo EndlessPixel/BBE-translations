@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Geral",
+  "bbe.config.sodium.pagetext.optimizations" : "Otimizações",
+  "bbe.config.sodium.pagetext.animations" : "Animações",
+  "bbe.config.sodium.pagetext.advanced" : "Avançado",
+
+  "bbe.config.storage.main.optimize.master" : "Ativar BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Utilizado para ativar ou desativar o BBE e todas as suas otimizações",
+
+  "bbe.config.storage.main.misc.shademode" : "Modo de sombreamento",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Escolha o método de sombreamento a usar nas entidades de bloco otimizadas pelo BBE. O Sodium pode parecer melhor porque aplica oclusão ambiente e mapas de luz por canto em vez de por face, mas pode causar uma diferença percetível quando as entidades de bloco alternam entre a renderização Vanilla e a do Sodium.",
+
+  "bbe.config.storage.main.optimize.chest" : "Otimizar baú",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Utilizado para ativar ou desativar a otimização dos baús",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Otimizar caixa de Shulker",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Utilizado para ativar ou desativar a otimização das caixas de Shulker",
+
+  "bbe.config.storage.main.optimize.sign" : "Otimizar placa",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Utilizado para ativar ou desativar a otimização das placas",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Otimizar vaso decorativo",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Utilizado para ativar ou desativar a otimização dos vasos decorativos",
+
+  "bbe.config.storage.main.optimize.banner" : "Otimizar bandeira",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Utilizado para ativar ou desativar a otimização das bandeiras",
+
+  "bbe.config.storage.main.optimize.bell" :  "Otimizar sino",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Utilizado para ativar ou desativar a otimização dos sinos",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Otimizar estátua de golem de cobre",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Utilizado para ativar ou desativar a otimização da estátua de golem de cobre",
+
+  "bbe.config.storage.main.optimize.shelf" : "Otimizar prateleira",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Utilizado para ativar ou desativar a otimização das prateleiras",
+
+  "bbe.config.storage.main.optimize.campfire" : "Otimizar fogueira",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Utilizado para ativar ou desativar a otimização das fogueiras",
+
+  "bbe.config.storage.main.optimize.lectern" : "Otimizar estante de leitura",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Utilizado para ativar ou desativar a otimização das estantes de leitura",
+
+  "bbe.config.storage.main.animation.chest" : "Animar baú",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Utilizado para ativar ou desativar a animação dos baús",
+
+  "bbe.config.storage.main.animation.shulker" : "Animar caixa de Shulker",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Utilizado para ativar ou desativar a animação das caixas de Shulker",
+
+  "bbe.config.storage.main.animation.bell" : "Animar sino",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Utilizado para ativar ou desativar a animação dos sinos",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Animar vaso decorativo",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Utilizado para ativar ou desativar a animação dos vasos decorativos",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Gráficos da bandeira",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Define em que passagem de renderização as bandeiras devem ser desenhadas (Rápido = recorte, Elegante = translúcido)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Baú de Natal",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Utilizado para ativar ou desativar as texturas de Natal dos baús",
+
+  "bbe.config.storage.main.misc.render_passes" : "Passagens de renderização extra",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Define quantas passagens extra manter uma entidade de bloco no estado animado após o fim da animação",
+
+  "bbe.config.storage.main.misc.sign_text" : "Texto da placa",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Utilizado para ativar ou desativar a renderização do texto da placa",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Distância de renderização do texto da placa",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Define a que distância (em blocos) começar a renderizar o texto da placa",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Eliminação do texto da placa",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Ignora a renderização do texto no lado que não está visível. Utilizado para ativar ou desativar a eliminação de faces traseiras do texto da placa",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Agendador de atualizações",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Define qual agendador usar. Inteligente atualiza as entidades de bloco com base em vários fatores, como visibilidade (sem atualizações diretas), enquanto Rápido atualiza de imediato",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Esta opção não está disponível porque foi detetado um mod incompatível!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Rápido",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Inteligente",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Rápido",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Elegante",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Posição da bandeira",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Roda a tela/a bandeira para uma posição predefinida"
+}

@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Általános",
+  "bbe.config.sodium.pagetext.optimizations" : "Optimalizációk",
+  "bbe.config.sodium.pagetext.animations" : "Animációk",
+  "bbe.config.sodium.pagetext.advanced" : "Haladó",
+
+  "bbe.config.storage.main.optimize.master" : "BBE engedélyezése",
+  "bbe.config.storage.main.optimize.master.tooltip" : "A BBE és összes optimalizációja be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.misc.shademode" : "Árnyékolási mód",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Válassza ki, milyen árnyékolási módszert használjon a BBE által optimalizált blokkentitások. A Sodium jobban nézhet ki, mert sarokként, nem pedig laponként alkalmazza a környezeti okklúziót és a fényterképeket, de feltűnő különbséget okozhat, amikor a blokkentitások Vanilla és Sodium renderelés között váltanak.",
+
+  "bbe.config.storage.main.optimize.chest" : "Láda optimalizálása",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "A ládaoptimalizálás be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Shulker-doboz optimalizálása",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "A Shulker-doboz optimalizálásának be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.optimize.sign" : "Tábla optimalizálása",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "A táblaoptimalizálás be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Díszes cserép optimalizálása",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "A díszes cserépek optimalizálásának be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.optimize.banner" : "Zászló optimalizálása",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "A zászlóoptimalizálás be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.optimize.bell" :  "Harang optimalizálása",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "A harangoptimalizálás be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Rézgolem-szobor optimalizálása",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "A rézgolem-szobor optimalizálásának be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.optimize.shelf" : "Polc optimalizálása",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "A polcoptimalizálás be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.optimize.campfire" : "Tábortűz optimalizálása",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "A tábortűz-optimalizálás be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.optimize.lectern" : "Olvasóállvány optimalizálása",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Az olvasóállvány optimalizálásának be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.animation.chest" : "Láda animálása",
+  "bbe.config.storage.main.animation.chest.tooltip" : "A ládaanimáció be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.animation.shulker" : "Shulker-doboz animálása",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "A Shulker-doboz animációjának be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.animation.bell" : "Harang animálása",
+  "bbe.config.storage.main.animation.bell.tooltip" : "A haranganimáció be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Díszes cserép animálása",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "A díszes cserépek animációjának be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Zászlógrafika",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Előre eldönti, melyik renderelési fázisban rajzolják a zászlókat (Gyors = kivágás, Fancy = félig átlátszó)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Karácsonyi láda",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "A ládák karácsonyi textúrájának be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.misc.render_passes" : "Extra renderelési fázisok",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Előre eldönti, hány extra fázissal tartsa animált állapotban a blokkentitást az animáció befejezése után",
+
+  "bbe.config.storage.main.misc.sign_text" : "Táblaszöveg",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "A táblaszöveg renderelésének be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Táblaszöveg renderelési távolsága",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Előre eldönti, milyen távolságtól (blokk) kezdje renderelni a tábla szövegét",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Táblaszöveg kivágása",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Kihagyja a nem látható oldalon lévő szöveg renderelését. A táblaszöveg hátlap-kivágásának be- vagy kikapcsolására szolgál",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Frissítési ütemező",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Előre eldönti, melyik ütemezőt használja. Az Okos több tényező, például a láthatóság alapján frissít blokkentitásokat (közvetlen frissítés nélkül), a Gyors pedig azonnal frissít",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Ez az opció nem érhető el, mert nem kompatibilis modot észleltünk!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Gyors",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Okos",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Gyors",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fancy",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Zászló póz",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Előre beállított pozícióba forgatja a zászló vásznát/zászlaját"
+}

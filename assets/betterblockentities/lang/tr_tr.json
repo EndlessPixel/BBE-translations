@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Genel",
+  "bbe.config.sodium.pagetext.optimizations" : "Optimizasyonlar",
+  "bbe.config.sodium.pagetext.animations" : "Animasyonlar",
+  "bbe.config.sodium.pagetext.advanced" : "Gelişmiş",
+
+  "bbe.config.storage.main.optimize.master" : "BBE'yi etkinleştir",
+  "bbe.config.storage.main.optimize.master.tooltip" : "BBE'yi ve tüm optimizasyonlarını açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.misc.shademode" : "Gölgelendirme modu",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "BBE tarafından optimize edilen blok varlıkları için kullanılacak gölgelendirme yöntemini seçin. Sodium, ortam oklüzyonu ve ışık haritalarını yüzey başına yerine köşe başına uyguladığı için daha iyi görünebilir; ancak blok varlıkları Vanilla ve Sodium işleme arasında geçiş yaptığında belirgin bir fark oluşabilir.",
+
+  "bbe.config.storage.main.optimize.chest" : "Sandığı optimize et",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Sandık optimizasyonunu açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Shulker kutusunu optimize et",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Shulker kutusu optimizasyonunu açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.optimize.sign" : "Tabelayı optimize et",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Tabela optimizasyonunu açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Süslü çömleği optimize et",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Süslü çömlek optimizasyonunu açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.optimize.banner" : "Bayrağı optimize et",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Bayrak optimizasyonunu açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.optimize.bell" :  "Çanı optimize et",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Çan optimizasyonunu açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Bakır golem heykelini optimize et",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Bakır golem heykeli optimizasyonunu açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.optimize.shelf" : "Rafı optimize et",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Raf optimizasyonunu açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.optimize.campfire" : "Kamp ateşini optimize et",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Kamp ateşi optimizasyonunu açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.optimize.lectern" : "Kürsüyü optimize et",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Kürsü optimizasyonunu açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.animation.chest" : "Sandığı canlandır",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Sandık animasyonunu açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.animation.shulker" : "Shulker kutusunu canlandır",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Shulker kutusu animasyonunu açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.animation.bell" : "Çanı canlandır",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Çan animasyonunu açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Süslü çömleği canlandır",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Süslü çömlek animasyonunu açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Bayrak grafikleri",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Bayrakların hangi işleme geçişinde çizileceğine karar verir (Hızlı = kesme, Fancy = yarı saydam)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Noel sandığı",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Sandıkların Noel dokularını açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.misc.render_passes" : "Ek işleme geçişleri",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Animasyon bittikten sonra bir blok varlığını animasyon durumunda tutmak için kaç ek işleme geçişi kullanılacağına karar verir",
+
+  "bbe.config.storage.main.misc.sign_text" : "Tabela yazısı",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Tabela yazısının işlenmesini açmak veya kapatmak için kullanılır",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Tabela yazısı işleme mesafesi",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Tabela yazısının hangi mesafede (blok) çizilmeye başlanacağına karar verir",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Tabela yazısı kırpması",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Görünmeyen taraftaki tabela yazısının çizilmesini atlar. Tabela yazısı arka yüz kırpma işleminin açılıp kapatılması için kullanılır",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Güncelleme zamanlayıcısı",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Hangi zamanlayıcının kullanılacağına karar verir. Akıllı, görünürlük gibi çeşitli faktörlere göre blok varlıklarını günceller (doğrudan güncelleme yok), Hızlı ise hemen günceller",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Uyumsuz bir mod algılandığı için bu seçenek kullanılamıyor!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Hızlı",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Akıllı",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Hızlı",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fancy",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Bayrak duruşu",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Bayrak tuvalini/bayrağı önceden ayarlanmış bir konuma döndürür"
+}

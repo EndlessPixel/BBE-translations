@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "일반",
+  "bbe.config.sodium.pagetext.optimizations" : "최적화",
+  "bbe.config.sodium.pagetext.animations" : "애니메이션",
+  "bbe.config.sodium.pagetext.advanced" : "고급",
+
+  "bbe.config.storage.main.optimize.master" : "BBE 활성화",
+  "bbe.config.storage.main.optimize.master.tooltip" : "BBE와 모든 최적화를 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.misc.shademode" : "음영 모드",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "BBE 최적화 블록 엔티티에 사용할 음영 방식을 선택합니다. Sodium은 면이 아닌 모서리별로 앰비언트 오클루전과 라이트맵을 적용하므로 더 좋아 보일 수 있지만, 블록 엔티티가 바닐라와 Sodium 렌더링 사이를 전환할 때 뚜렷한 차이가 생길 수 있습니다.",
+
+  "bbe.config.storage.main.optimize.chest" : "상자 최적화",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "상자 최적화를 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.optimize.shulker" :  "셜커 상자 최적화",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "셜커 상자 최적화를 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.optimize.sign" : "표지판 최적화",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "표지판 최적화를 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "장식 항아리 최적화",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "장식 항아리 최적화를 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.optimize.banner" : "현수막 최적화",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "현수막 최적화를 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.optimize.bell" :  "종 최적화",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "종 최적화를 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "구리 골렘 조각상 최적화",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "구리 골렘 조각상 최적화를 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.optimize.shelf" : "선반 최적화",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "선반 최적화를 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.optimize.campfire" : "모닥불 최적화",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "모닥불 최적화를 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.optimize.lectern" : "독서대 최적화",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "독서대 최적화를 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.animation.chest" : "상자 애니메이션",
+  "bbe.config.storage.main.animation.chest.tooltip" : "상자 애니메이션을 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.animation.shulker" : "셜커 상자 애니메이션",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "셜커 상자 애니메이션을 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.animation.bell" : "종 애니메이션",
+  "bbe.config.storage.main.animation.bell.tooltip" : "종 애니메이션을 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "장식 항아리 애니메이션",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "장식 항아리 애니메이션을 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "현수막 그래픽",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "현수막을 어떤 렌더 패스로 그릴지 결정합니다 (빠름 = 컷아웃, 화려함 = 반투명)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "크리스마스 상자",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "상자의 크리스마스 텍스처를 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.misc.render_passes" : "추가 렌더 패스",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "애니메이션이 끝난 뒤 블록 엔티티를 애니메이션 상태로 유지할 추가 렌더 패스 수를 결정합니다",
+
+  "bbe.config.storage.main.misc.sign_text" : "표지판 글자",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "표지판 글자 렌더링을 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "표지판 글자 렌더 거리",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "표지판 글자를 렌더링하기 시작할 거리(블록)를 결정합니다",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "표지판 글자 컬링",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "보이지 않는 면의 표지판 글자 렌더링을 건너뜁니다. 표지판 글자 후면 컬링을 켜거나 끄는 데 사용됩니다",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "업데이트 스케줄러",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "사용할 업데이트 스케줄러를 결정합니다. 스마트는 가시성 같은 여러 요인을 바탕으로 블록 엔티티를 업데이트하고(직접 업데이트 없음), 빠름은 즉시 업데이트합니다",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "호환되지 않는 모드가 감지되어 이 옵션을 사용할 수 없습니다!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "빠름",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "스마트",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "빠름",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "화려함",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "바닐라",
+
+  "bbe.config.storage.main.misc.banner_pose" : "현수막 자세",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "현수막 캔버스/깃발을 미리 설정한 위치로 회전합니다"
+}

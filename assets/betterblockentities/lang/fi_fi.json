@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Yleinen",
+  "bbe.config.sodium.pagetext.optimizations" : "Optimoinnit",
+  "bbe.config.sodium.pagetext.animations" : "Animaatiot",
+  "bbe.config.sodium.pagetext.advanced" : "Edistynyt",
+
+  "bbe.config.storage.main.optimize.master" : "Ota BBE käyttöön",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Käytetään BBE:n ja kaikkien sen optimointien ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.misc.shademode" : "Varjostustila",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Valitse BBE-optimoitujen lohkokokonaisuuksien varjostusmenetelmä. Sodium voi näyttää paremmalta, koska se käyttää ympäristöokkluusiota ja valokarttoja kulmittain eikä tahkoittain, mutta se voi aiheuttaa selkeän eron, kun lohkokokonaisuus vaihtaa Vanilla- ja Sodium-renderingin välillä.",
+
+  "bbe.config.storage.main.optimize.chest" : "Optimoi arkku",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Käytetään arkun optimoinnin ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Optimoi shulkerlaatikko",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Käytetään shulkerlaatikoiden optimoinnin ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.optimize.sign" : "Optimoi kyltti",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Käytetään kylttien optimoinnin ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Optimoi koristeellinen ruukku",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Käytetään koristeellisten ruukkujen optimoinnin ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.optimize.banner" : "Optimoi lippu",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Käytetään lippujen optimoinnin ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.optimize.bell" :  "Optimoi kello",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Käytetään kellojen optimoinnin ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Optimoi kuparigolemin patsas",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Käytetään kuparigolemin patsaan optimoinnin ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.optimize.shelf" : "Optimoi hylly",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Käytetään hyllyjen optimoinnin ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.optimize.campfire" : "Optimoi nuotio",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Käytetään nuotioiden optimoinnin ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.optimize.lectern" : "Optimoi lukupultti",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Käytetään lukupulttien optimoinnin ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.animation.chest" : "Animaatio arkulle",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Käytetään arkun animaation ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.animation.shulker" : "Animaatio shulkerlaatikolle",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Käytetään shulkerlaatikoiden animaation ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.animation.bell" : "Animaatio kellolle",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Käytetään kellojen animaation ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Animaatio koristeelliselle ruukulle",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Käytetään koristeellisten ruukkujen animaation ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Lipun grafiikka",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Määrää, missä renderöintikäydessä liput piirretään (Nopea = leikkaus, Fancy = puoliläpinäkyvä)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Joulun arkku",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Käytetään arkkuen joulutekstuurien ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.misc.render_passes" : "Ylimääräiset renderöintikäydet",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Määrää, kuinka monta ylimääräistä käytä pitää lohkokokonaisuus animaatiotilassa animaation päätyttyä",
+
+  "bbe.config.storage.main.misc.sign_text" : "Kylttiteksti",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Käytetään kylttitekstin renderöinnin ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Kylttitekstin renderöintietäisyys",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Määrää etäisyyden (lohkoina), josta kylttiteksti alkaa renderöityä",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Kylttitekstin karsinta",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Ohittaa tekstin piirtämisen näkymättömällä puolella. Käytetään kylttitekstin takapuolen karsinnan ottamiseen käyttöön tai pois käytöstä",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Päivitysaikatauluttaja",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Määrää käytettävän aikatauluttajan. Älykäs päivittää lohkokokonaisuudet useiden tekijöiden, kuten näkyvyyden (ei suoria päivityksiä), perusteella, kun taas Nopea päivittää heti",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Tämä vaihtoehto ei ole käytettävissä, koska yhteensopimaton mod havaittiin!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Nopea",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Älykäs",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Nopea",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fancy",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Lipun asento",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Kääntää lipun kankaan/lipun esiasetettuun asentoon"
+}

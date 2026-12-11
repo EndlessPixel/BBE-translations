@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Общо",
+  "bbe.config.sodium.pagetext.optimizations" : "Оптимизации",
+  "bbe.config.sodium.pagetext.animations" : "Анимации",
+  "bbe.config.sodium.pagetext.advanced" : "Разширени",
+
+  "bbe.config.storage.main.optimize.master" : "Активиране на BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Използва се за включване или изключване на BBE и всички негови оптимизации",
+
+  "bbe.config.storage.main.misc.shademode" : "Режим на засенчване",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Изберете метода на засенчване за оптимизираните блокови обекти на BBE. Sodium може да изглежда по-добре, защото прилага оклузия на околната светлина и светлинни карти за всеки ъгъл вместо за всяка стена, но може да доведе до забележима разлика при преход между Vanilla и Sodium рендирането.",
+
+  "bbe.config.storage.main.optimize.chest" : "Оптимизиране на сандък",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Използва се за включване или изключване на оптимизацията на сандъците",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Оптимизиране на шалкерова кутия",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Използва се за включване или изключване на оптимизацията на шалкеровите кутии",
+
+  "bbe.config.storage.main.optimize.sign" : "Оптимизиране на табела",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Използва се за включване или изключване на оптимизацията на табелите",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Оптимизиране на декорирана саксия",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Използва се за включване или изключване на оптимизацията на декорираните саксии",
+
+  "bbe.config.storage.main.optimize.banner" : "Оптимизиране на знаме",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Използва се за включване или изключване на оптимизацията на знамената",
+
+  "bbe.config.storage.main.optimize.bell" :  "Оптимизиране на камбана",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Използва се за включване или изключване на оптимизацията на камбаните",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Оптимизиране на статуя на меден голем",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Използва се за включване или изключване на оптимизацията на статуята на медния голем",
+
+  "bbe.config.storage.main.optimize.shelf" : "Оптимизиране на рафт",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Използва се за включване или изключване на оптимизацията на рафтовете",
+
+  "bbe.config.storage.main.optimize.campfire" : "Оптимизиране на огън",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Използва се за включване или изключване на оптимизацията на огньовете",
+
+  "bbe.config.storage.main.optimize.lectern" : "Оптимизиране на аналой",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Използва се за включване или изключване на оптимизацията на аналоите",
+
+  "bbe.config.storage.main.animation.chest" : "Анимиране на сандък",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Използва се за включване или изключване на анимацията на сандъците",
+
+  "bbe.config.storage.main.animation.shulker" : "Анимиране на шалкерова кутия",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Използва се за включване или изключване на анимацията на шалкеровите кутии",
+
+  "bbe.config.storage.main.animation.bell" : "Анимиране на камбана",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Използва се за включване или изключване на анимацията на камбаните",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Анимиране на декорирана саксия",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Използва се за включване или изключване на анимацията на декорираните саксии",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Графика на знамето",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Определя в кой рендер проход да се изобразяват знамената (Бързо = отрязване, Fancy = полупрозрачно)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Коледен сандък",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Използва се за включване или изключване на коледните текстури на сандъците",
+
+  "bbe.config.storage.main.misc.render_passes" : "Допълнителни рендер проходи",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Определя колко допълнителни прохода да държат блоковия обект в анимирано състояние след края на анимацията",
+
+  "bbe.config.storage.main.misc.sign_text" : "Текст на табелата",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Използва се за включване или изключване на рендирането на текста на табелите",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Разстояние на рендиране на текста",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Определя от какво разстояние (в блокове) да започне рендирането на текста",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Отсичане на текста",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Пропуска рендирането на текста от невидимата страна. Използва се за включване или изключване на отсичането на задната страна",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Планировчик на обновявания",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Определя кой планировчик да се използва. Умният обновява блоковите обекти според няколко фактора като видимост (без преки обновявания), а Бързият обновява веднага",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Тази опция не е налична, защото е открит несъвместим мод!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Бързо",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Умен",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Бързо",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fancy",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Поза на знамето",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Завърта платното/знамето в предварително зададена позиция"
+}

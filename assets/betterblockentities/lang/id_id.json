@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Umum",
+  "bbe.config.sodium.pagetext.optimizations" : "Optimalisasi",
+  "bbe.config.sodium.pagetext.animations" : "Animasi",
+  "bbe.config.sodium.pagetext.advanced" : "Lanjutan",
+
+  "bbe.config.storage.main.optimize.master" : "Aktifkan BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Digunakan untuk menyalakan atau mematikan BBE dan semua optimalisasinya",
+
+  "bbe.config.storage.main.misc.shademode" : "Mode naungan",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Pilih metode naungan untuk entitas blok yang dioptimalkan BBE. Sodium mungkin terlihat lebih baik karena menerapkan ambient occlusion dan lightmap per sudut, bukan per wajah, tetapi dapat menyebabkan perbedaan jelas saat entitas blok berpindah antara rendering Vanilla dan Sodium.",
+
+  "bbe.config.storage.main.optimize.chest" : "Optimalisasi peti",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Digunakan untuk menyalakan atau mematikan optimalisasi peti",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Optimalisasi kotak Shulker",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Digunakan untuk menyalakan atau mematikan optimalisasi kotak Shulker",
+
+  "bbe.config.storage.main.optimize.sign" : "Optimalisasi papan tanda",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Digunakan untuk menyalakan atau mematikan optimalisasi papan tanda",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Optimalisasi pot dekoratif",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Dipakai untuk menyalakan atau mematikan optimalisasi pot dekoratif",
+
+  "bbe.config.storage.main.optimize.banner" : "Optimasi spanduk",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Dipakai untuk menyalakan atau mematikan optimalisasi spanduk",
+
+  "bbe.config.storage.main.optimize.bell" :  "Optimasi lonceng",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Dipakai untuk menyalakan atau mematikan optimasi lonceng",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Optimalisasi patung golem tembaga",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Dipakai untuk menyalakan atau mematikan optimalisasi patung golem tembaga",
+
+  "bbe.config.storage.main.optimize.shelf" : "Optimalisasi rak",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Dipakai untuk menyalakan atau mematikan optimalisasi rak",
+
+  "bbe.config.storage.main.optimize.campfire" : "Optimalisasi api unggun",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Dipakai untuk menyalakan atau mematikan optimalisasi api unggun",
+
+  "bbe.config.storage.main.optimize.lectern" : "Optimalisasi mimbar",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Dipakai untuk menyalakan atau mematikan optimalisasi mimbar",
+
+  "bbe.config.storage.main.animation.chest" : "Animasi peti",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Digunakan untuk menyalakan atau mematikan animasi peti",
+
+  "bbe.config.storage.main.animation.shulker" : "Animasi kotak Shulker",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Digunakan untuk menyalakan atau mematikan animasi kotak Shulker",
+
+  "bbe.config.storage.main.animation.bell" : "Animasi lonceng",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Digunakan untuk menyalakan atau mematikan animasi lonceng",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Animasi pot dekoratif",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Digunakan untuk menyalakan atau mematikan animasi pot dekoratif",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Grafis spanduk",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Menentukan pass render mana spanduk harus digambar (Cepat = cutout, Fancy = translusen)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Peti Natal",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Digunakan untuk menyalakan atau mematikan tekstur Natal pada peti",
+
+  "bbe.config.storage.main.misc.render_passes" : "Pass render tambahan",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Menentukan berapa pass tambahan untuk menjaga entitas blok tetap beranimasi setelah animasi selesai",
+
+  "bbe.config.storage.main.misc.sign_text" : "Teks papan tanda",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Digunakan untuk menyalakan atau mematikan render teks papan tanda",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Jarak render teks papan tanda",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Menentukan jarak (dalam blok) mulai render teks papan tanda",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Pembuangan teks papan tanda",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Melewati render teks pada sisi yang tidak terlihat. Digunakan untuk menyalakan atau mematikan backface culling teks papan tanda",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Penjadwal pembaruan",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Menentukan penjadwal yang dipakai. Cerdas memperbarui entitas blok berdasarkan beberapa faktor seperti visibilitas (tanpa pembaruan langsung), sedangkan Cepat memperbarui segera",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Opsi ini tidak tersedia karena mod yang tidak kompatibel terdeteksi!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Cepat",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Cerdas",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Cepat",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fancy",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Pose spanduk",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Memutar kanvas/bendera spanduk ke posisi yang telah ditentukan"
+}

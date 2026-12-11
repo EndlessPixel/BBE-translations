@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "全般",
+  "bbe.config.sodium.pagetext.optimizations" : "最適化",
+  "bbe.config.sodium.pagetext.animations" : "アニメーション",
+  "bbe.config.sodium.pagetext.advanced" : "詳細",
+
+  "bbe.config.storage.main.optimize.master" : "BBE を有効にする",
+  "bbe.config.storage.main.optimize.master.tooltip" : "BBE とすべての最適化の ON/OFF を切り替えます",
+
+  "bbe.config.storage.main.misc.shademode" : "シェードモード",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "BBE 最適化ブロックエンティティに使用するシェーディング方法を選択します。Sodium は面ごとではなく角ごとにアンビエントオクルージョンとライトマップを適用するため、より美しく見える場合がありますが、ブロックエンティティがバニラと Sodium のレンダリング間で切り替わる際に明確な違いが生じることがあります。",
+
+  "bbe.config.storage.main.optimize.chest" : "チェストを最適化",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "チェストの最適化を ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.optimize.shulker" :  "シュルカーボックスを最適化",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "シュルカーボックスの最適化を ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.optimize.sign" : "看板を最適化",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "看板の最適化を ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "装飾壺を最適化",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "装飾壺の最適化を ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.optimize.banner" : "旗を最適化",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "旗の最適化を ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.optimize.bell" :  "鐘を最適化",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "鐘の最適化を ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "銅ゴーレム像を最適化",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "銅ゴーレム像の最適化を ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.optimize.shelf" : "棚を最適化",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "棚の最適化を ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.optimize.campfire" : "焚き火を最適化",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "焚き火の最適化を ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.optimize.lectern" : "書見台を最適化",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "書見台の最適化を ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.animation.chest" : "チェストをアニメーション",
+  "bbe.config.storage.main.animation.chest.tooltip" : "チェストのアニメーションを ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.animation.shulker" : "シュルカーボックスをアニメーション",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "シュルカーボックスのアニメーションを ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.animation.bell" : "鐘をアニメーション",
+  "bbe.config.storage.main.animation.bell.tooltip" : "鐘のアニメーションを ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "装飾壺をアニメーション",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "装飾壺のアニメーションを ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "旗の描画",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "旗をどのレンダーパスで描画するか決めます（高速 = カットアウト、高品質 = 半透明）",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "クリスマスチェスト",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "チェストのクリスマステクスチャを ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.misc.render_passes" : "追加レンダーパス",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "アニメーション終了後、ブロックエンティティをアニメーション状態に保つ追加レンダーパス数を決めます",
+
+  "bbe.config.storage.main.misc.sign_text" : "看板の文字",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "看板文字の描画を ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "看板文字の描画距離",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "何ブロック離れた地点から看板文字を描画し始めるか決めます",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "看板文字のカリング",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "見えない側の看板文字の描画を省略します。看板文字の背面カリングを ON/OFF 切り替えます",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "更新スケジューラ",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "使用する更新スケジューラを決めます。スマートは可視性など複数の要因に基づいてブロックエンティティを更新し（直接更新なし）、高速は即座に更新します",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "互換性のない Mod が検出されたため、このオプションは使用できません！",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "高速",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "スマート",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "高速",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "高品質",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "バニラ",
+
+  "bbe.config.storage.main.misc.banner_pose" : "旗のポーズ",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "旗のキャンバス/旗面をプリセット位置へ回転させます"
+}

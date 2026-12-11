@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "सामान्य",
+  "bbe.config.sodium.pagetext.optimizations" : "अनुकूलन",
+  "bbe.config.sodium.pagetext.animations" : "एनिमेशन",
+  "bbe.config.sodium.pagetext.advanced" : "उन्नत",
+
+  "bbe.config.storage.main.optimize.master" : "BBE सक्षम करें",
+  "bbe.config.storage.main.optimize.master.tooltip" : "BBE और इसके सभी अनुकूलन चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.misc.shademode" : "छायांकन मोड",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "BBE द्वारा अनुकूलित ब्लॉक एंटिटी के लिए छायांकन विधि चुनें। Sodium बेहतर दिख सकता है क्योंकि यह प्रति फेस के बजाय प्रति कोने ambient occlusion और lightmap लागू करता है, लेकिन जब ब्लॉक एंटिटी Vanilla और Sodium रेंडरिंग के बीच बदलती है तो यह स्पष्ट अंतर पैदा कर सकता है।",
+
+  "bbe.config.storage.main.optimize.chest" : "चेस्ट अनुकूलित करें",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "चेस्ट अनुकूलन चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.optimize.shulker" :  "शुल्कर बॉक्स अनुकूलित करें",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "शुल्कर बॉक्स अनुकूलन चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.optimize.sign" : "साइन अनुकूलित करें",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "साइन अनुकूलन चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "सजाया हुआ बर्तन अनुकूलित करें",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "सजाए हुए बर्तनों का अनुकूलन चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.optimize.banner" : "बैनर अनुकूलित करें",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "बैनर अनुकूलन चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.optimize.bell" :  "घंटी अनुकूलित करें",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "घंटी अनुकूलन चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "तांबे के गॉलेम की मूर्ति अनुकूलित करें",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "तांबे के गॉलेम की मूर्ति का अनुकूलन चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.optimize.shelf" : "शेल्फ अनुकूलित करें",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "शेल्फ अनुकूलन चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.optimize.campfire" : "कैंपफायर अनुकूलित करें",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "कैंपफायर अनुकूलन चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.optimize.lectern" : "लेकटर्न अनुकूलित करें",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "लेकटर्न अनुकूलन चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.animation.chest" : "चेस्ट एनिमेट करें",
+  "bbe.config.storage.main.animation.chest.tooltip" : "चेस्ट एनिमेशन चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.animation.shulker" : "शुल्कर बॉक्स एनिमेट करें",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "शुल्कर बॉक्स एनिमेशन चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.animation.bell" : "घंटी एनिमेट करें",
+  "bbe.config.storage.main.animation.bell.tooltip" : "घंटी एनिमेशन चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "सजाया हुआ बर्तन एनिमेट करें",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "सजाए हुए बर्तनों का एनिमेशन चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "बैनर ग्राफ़िक्स",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "तय करता है कि बैनर किस रेंडर पास में प्रदर्शित हों (फ़ास्ट = कटआउट, फ़ैंसी = पारदर्शी)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "क्रिसमस चेस्ट",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "चेस्ट की क्रिसमस टेक्सचर चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.misc.render_passes" : "अतिरिक्त रेंडर पास",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "तय करता है कि एनिमेशन खत्म होने के बाद ब्लॉक एंटिटी को एनिमेटेड स्थिति में रखने के लिए कितने अतिरिक्त रेंडर पास रखे जाएँ",
+
+  "bbe.config.storage.main.misc.sign_text" : "साइन टेक्स्ट",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "साइन टेक्स्ट रेंडरिंग चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "साइन टेक्स्ट रेंडर दूरी",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "तय करता है कि साइन टेक्स्ट किस दूरी (ब्लॉक) से रेंडर होना शुरू हो",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "साइन टेक्स्ट कलिंग",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "दिखने वाली तरफ़ नहीं वाले साइन टेक्स्ट के रेंडरिंग को छोड़ता है। साइन टेक्स्ट बैकफेस कलिंग चालू या बंद करने के लिए उपयोग किया जाता है",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "अपडेट शेड्यूलर",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "तय करता है कि कौन-सा शेड्यूलर उपयोग हो। स्मार्ट दृश्यता जैसे कई कारकों के आधार पर ब्लॉक एंटिटी अपडेट करता है (कोई प्रत्यक्ष अपडेट नहीं), जबकि फ़ास्ट तुरंत अपडेट करता है",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "असंगत मॉड मिलने के कारण यह विकल्प उपलब्ध नहीं है!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "फ़ास्ट",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "स्मार्ट",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "फ़ास्ट",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "फ़ैंसी",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "बैनर पोज़",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "बैनर कैनवास/झंडे को पूर्व-निर्धारित स्थिति में घुमाता है"
+}

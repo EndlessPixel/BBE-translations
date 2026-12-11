@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Allgemein",
+  "bbe.config.sodium.pagetext.optimizations" : "Optimierungen",
+  "bbe.config.sodium.pagetext.animations" : "Animationen",
+  "bbe.config.sodium.pagetext.advanced" : "Erweitert",
+
+  "bbe.config.storage.main.optimize.master" : "BBE aktivieren",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Dient zum Ein- oder Ausschalten von BBE und aller seiner Optimierungen",
+
+  "bbe.config.storage.main.misc.shademode" : "Schattierungsmodus",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Wählt die Schattierungsmethode für von BBE optimierte Blockentitäten. Sodium sieht möglicherweise besser aus, da es Umgebungsokklusion und Lightmaps pro Ecke statt pro Fläche anwendet; beim Wechsel zwischen Vanilla- und Sodium-Rendering kann jedoch ein deutlicher Unterschied entstehen.",
+
+  "bbe.config.storage.main.optimize.chest" : "Truhe optimieren",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Dient zum Ein- oder Ausschalten der Truhen-Optimierung",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Shulker-Kiste optimieren",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Dient zum Ein- oder Ausschalten der Shulker-Kisten-Optimierung",
+
+  "bbe.config.storage.main.optimize.sign" : "Schild optimieren",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Dient zum Ein- oder Ausschalten der Schild-Optimierung",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Dekorierten Topf optimieren",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Dient zum Ein- oder Ausschalten der Optimierung dekorierter Töpfe",
+
+  "bbe.config.storage.main.optimize.banner" : "Banner optimieren",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Dient zum Ein- oder Ausschalten der Banner-Optimierung",
+
+  "bbe.config.storage.main.optimize.bell" :  "Glocke optimieren",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Dient zum Ein- oder Ausschalten der Glocken-Optimierung",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Kupfergolem-Statue optimieren",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Dient zum Ein- oder Ausschalten der Optimierung der Kupfergolem-Statue",
+
+  "bbe.config.storage.main.optimize.shelf" : "Regal optimieren",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Dient zum Ein- oder Ausschalten der Regal-Optimierung",
+
+  "bbe.config.storage.main.optimize.campfire" : "Lagerfeuer optimieren",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Dient zum Ein- oder Ausschalten der Lagerfeuer-Optimierung",
+
+  "bbe.config.storage.main.optimize.lectern" : "Lesepult optimieren",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Dient zum Ein- oder Ausschalten der Lesepult-Optimierung",
+
+  "bbe.config.storage.main.animation.chest" : "Truhe animieren",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Dient zum Ein- oder Ausschalten der Truhen-Animation",
+
+  "bbe.config.storage.main.animation.shulker" : "Shulker-Kiste animieren",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Dient zum Ein- oder Ausschalten der Shulker-Kisten-Animation",
+
+  "bbe.config.storage.main.animation.bell" : "Glocke animieren",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Dient zum Ein- oder Ausschalten der Glocken-Animation",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Dekorierten Topf animieren",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Dient zum Ein- oder Ausschalten der Animation dekorierter Töpfe",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Banner-Grafik",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Legt fest, in welchem Renderpass Banner gerendert werden (Schnell = Cutout, Schön = Transluzent)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Weihnachtstruhe",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Dient zum Ein- oder Ausschalten der Weihnachtstexturen für Truhen",
+
+  "bbe.config.storage.main.misc.render_passes" : "Zusätzliche Renderpässe",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Legt fest, wie viele zusätzliche Renderpässe eine Blockentität nach Ende der Animation im animierten Zustand halten",
+
+  "bbe.config.storage.main.misc.sign_text" : "Schildtext",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Dient zum Ein- oder Ausschalten der Schildtext-Darstellung",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Schildtext-Renderdistanz",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Legt fest, ab welcher Entfernung (Blöcke) Schildtext gerendert wird",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Schildtext-Culling",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Überspringt das Rendern von Schildtext auf der nicht sichtbaren Seite. Dient zum Ein- oder Ausschalten der Rückseitenkullung für Schildtext",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Update-Scheduler",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Legt fest, welchen Update-Scheduler verwenden: „Intelligent“ aktualisiert Blockentitäten anhand mehrerer Faktoren wie Sichtbarkeit (keine direkten Updates), „Schnell“ aktualisiert sofort",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Diese Option ist nicht verfügbar, da ein inkompatibles Mod erkannt wurde!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Schnell",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Intelligent",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Schnell",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Schön",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Banner-Pose",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Dreht die Banner-Leinwand/Flagge in eine voreingestellte Position"
+}

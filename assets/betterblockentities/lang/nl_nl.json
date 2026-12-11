@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Algemeen",
+  "bbe.config.sodium.pagetext.optimizations" : "Optimalisaties",
+  "bbe.config.sodium.pagetext.animations" : "Animaties",
+  "bbe.config.sodium.pagetext.advanced" : "Geavanceerd",
+
+  "bbe.config.storage.main.optimize.master" : "BBE inschakelen",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Wordt gebruikt om BBE en al zijn optimalisaties aan of uit te zetten",
+
+  "bbe.config.storage.main.misc.shademode" : "Schaduwmodus",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Kies welke schaduwmethode wordt gebruikt voor door BBE geoptimaliseerde blokentiteiten. Sodium kan er beter uitzien omdat het omgevingsocclusie en lightmaps per hoek in plaats van per vlak toepast, maar het kan een duidelijk verschil veroorzaken wanneer blokentiteiten wisselen tussen Vanilla- en Sodium-rendering.",
+
+  "bbe.config.storage.main.optimize.chest" : "Kist optimaliseren",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Wordt gebruikt om de kistoptimalisatie aan of uit te zetten",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Shulkerkist optimaliseren",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Wordt gebruikt om de shulkerkistoptimalisatie aan of uit te zetten",
+
+  "bbe.config.storage.main.optimize.sign" : "Bord optimaliseren",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Wordt gebruikt om de bordoptimalisatie aan of uit te zetten",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Versierde pot optimaliseren",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Wordt gebruikt om de optimalisatie van versierde potten aan of uit te zetten",
+
+  "bbe.config.storage.main.optimize.banner" : "Banier optimaliseren",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Wordt gebruikt om de banieroptimalisatie aan of uit te zetten",
+
+  "bbe.config.storage.main.optimize.bell" :  "Bel optimaliseren",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Wordt gebruikt om de beloptimalisatie aan of uit te zetten",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Koperen-golemstandbeeld optimaliseren",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Wordt gebruikt om de optimalisatie van het koperen-golemstandbeeld aan of uit te zetten",
+
+  "bbe.config.storage.main.optimize.shelf" : "Plank optimaliseren",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Wordt gebruikt om de plankoptimalisatie aan of uit te zetten",
+
+  "bbe.config.storage.main.optimize.campfire" : "Kampvuur optimaliseren",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Wordt gebruikt om de kampvuuroptimalisatie aan of uit te zetten",
+
+  "bbe.config.storage.main.optimize.lectern" : "Lessenaar optimaliseren",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Wordt gebruikt om de lessenaaroptimalisatie aan of uit te zetten",
+
+  "bbe.config.storage.main.animation.chest" : "Kist animeren",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Wordt gebruikt om de kistanimatie aan of uit te zetten",
+
+  "bbe.config.storage.main.animation.shulker" : "Shulkerkist animeren",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Wordt gebruikt om de shulkerkistanimatie aan of uit te zetten",
+
+  "bbe.config.storage.main.animation.bell" : "Bel animeren",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Wordt gebruikt om de belanimatie aan of uit te zetten",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Versierde pot animeren",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Wordt gebruikt om de animatie van versierde potten aan of uit te zetten",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Banierafbeeldingen",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Bepaalt in welke renderpass banieren moeten worden gerenderd (Snel = cutout, Fancy = semi-transparant)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Kerstkist",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Wordt gebruikt om de kersttexturen voor kisten aan of uit te zetten",
+
+  "bbe.config.storage.main.misc.render_passes" : "Extra renderpassen",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Bepaalt hoeveel extra renderpassen een blokentiteit na afloop van de animatie in de geanimeerde toestand houden",
+
+  "bbe.config.storage.main.misc.sign_text" : "Bordtekst",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Wordt gebruikt om het renderen van bordtekst aan of uit te zetten",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Bordtekst-renderafstand",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Bepaalt op welke afstand (in blokken) bordtekst begint te renderen",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Bordtekst-culling",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Slaat het renderen van bordtekst aan de niet-zichtbare kant over. Wordt gebruikt om backface-culling van bordtekst aan of uit te zetten",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Update-planner",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Bepaalt welke update-planner wordt gebruikt. Slim werkt blokentiteiten bij op basis van factoren zoals zichtbaarheid (geen directe updates), terwijl Snel direct bijwerkt",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Deze optie is niet beschikbaar omdat een incompatibele mod is gedetecteerd!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Snel",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Slim",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Snel",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fancy",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Banierhouding",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Draait het banierdoek/de vlag naar een vooraf ingestelde positie"
+}

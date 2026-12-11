@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "ทั่วไป",
+  "bbe.config.sodium.pagetext.optimizations" : "การปรับปรุง",
+  "bbe.config.sodium.pagetext.animations" : "ภาพเคลื่อนไหว",
+  "bbe.config.sodium.pagetext.advanced" : "ขั้นสูง",
+
+  "bbe.config.storage.main.optimize.master" : "เปิดใช้งาน BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "ใช้เพื่อเปิดหรือปิด BBE และการปรับปรุงทั้งหมด",
+
+  "bbe.config.storage.main.misc.shademode" : "โหมดการให้เงา",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "เลือกวิธีให้เงาสำหรับเอนทิตีบล็อกที่ปรับปรุงโดย BBE Sodium อาจดูดีกว่าเพราะใช้การบดบังแสงโดยรอบและ lightmap ต่อมุมแทนต่อหน้า แต่อาจทำให้เกิดความแตกต่างชัดเจนเมื่อเอนทิตีบล็อกเปลี่ยนระหว่างการเรนเดอร์แบบ Vanilla และ Sodium",
+
+  "bbe.config.storage.main.optimize.chest" : "ปรับปรุงกล่อง",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "ใช้เพื่อเปิดหรือปิดการปรับปรุงกล่อง",
+
+  "bbe.config.storage.main.optimize.shulker" :  "ปรับปรุงกล่อง Shulker",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "ใช้เพื่อเปิดหรือปิดการปรับปรุงกล่อง Shulker",
+
+  "bbe.config.storage.main.optimize.sign" : "ปรับปรุงป้าย",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "ใช้เพื่อเปิดหรือปิดการปรับปรุงป้าย",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "ปรับปรุงหม้อตกแต่ง",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "ใช้เพื่อเปิดหรือปิดการปรับปรุงหม้อตกแต่ง",
+
+  "bbe.config.storage.main.optimize.banner" : "ปรับปรุงธง",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "ใช้เพื่อเปิดหรือปิดการปรับปรุงธง",
+
+  "bbe.config.storage.main.optimize.bell" :  "ปรับปรุงกระดิ่ง",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "ใช้เพื่อเปิดหรือปิดการปรับปรุงกระดิ่ง",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "ปรับปรุงรูปปั้นโกเลมทองแดง",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "ใช้เพื่อเปิดหรือปิดการปรับปรุงรูปปั้นโกเลมทองแดง",
+
+  "bbe.config.storage.main.optimize.shelf" : "ปรับปรุงชั้นวาง",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "ใช้เพื่อเปิดหรือปิดการปรับปรุงชั้นวาง",
+
+  "bbe.config.storage.main.optimize.campfire" : "ปรับปรุงกองไฟ",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "ใช้เพื่อเปิดหรือปิดการปรับปรุงกองไฟ",
+
+  "bbe.config.storage.main.optimize.lectern" : "ปรับปรุงโพเดียม",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "ใช้เพื่อเปิดหรือปิดการปรับปรุงโพเดียม",
+
+  "bbe.config.storage.main.animation.chest" : "ทำให้กล่องเคลื่อนไหว",
+  "bbe.config.storage.main.animation.chest.tooltip" : "ใช้เพื่อเปิดหรือปิดภาพเคลื่อนไหวของกล่อง",
+
+  "bbe.config.storage.main.animation.shulker" : "ทำให้กล่อง Shulker เคลื่อนไหว",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "ใช้เพื่อเปิดหรือปิดภาพเคลื่อนไหวของกล่อง Shulker",
+
+  "bbe.config.storage.main.animation.bell" : "ทำให้กระดิ่งเคลื่อนไหว",
+  "bbe.config.storage.main.animation.bell.tooltip" : "ใช้เพื่อเปิดหรือปิดภาพเคลื่อนไหวของกระดิ่ง",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "ทำให้หม้อตกแต่งเคลื่อนไหว",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "ใช้เพื่อเปิดหรือปิดภาพเคลื่อนไหวของหม้อตกแต่ง",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "กราฟิกธง",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "กำหนดว่าควรเรนเดอร์ธงใน pass ใด (เร็ว = ตัดออก, ฟานซี = โปร่งแสง)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "กล่องคริสต์มาส",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "ใช้เพื่อเปิดหรือปิดเทกซ์เจอร์คริสต์มาสของกล่อง",
+
+  "bbe.config.storage.main.misc.render_passes" : "Pass การเรนเดอร์เพิ่มเติม",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "กำหนดจำนวน pass เพิ่มเติมที่ให้เอนทิตีบล็อกอยู่ในสถานะภาพเคลื่อนไหวหลังภาพเคลื่อนไหวจบ",
+
+  "bbe.config.storage.main.misc.sign_text" : "ข้อความบนป้าย",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "ใช้เพื่อเปิดหรือปิดการเรนเดอร์ข้อความบนป้าย",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "ระยะเรนเดอร์ข้อความบนป้าย",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "กำหนดระยะ (เป็นบล็อก) ที่เริ่มเรนเดอร์ข้อความบนป้าย",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "การตัดข้อความบนป้าย",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "ข้ามการเรนเดอร์ข้อความบนด้านที่มองไม่เห็น ใช้เพื่อเปิดหรือปิดการตัดด้านหลังของข้อความบนป้าย",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "ตัวจัดการอัปเดต",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "กำหนดตัวจัดการอัปเดตที่ใช้ อัจฉริยะอัปเดตเอนทิตีบล็อกตามปัจจัยหลายอย่าง เช่น การมองเห็น (ไม่มีการอัปเดตโดยตรง) ส่วนเร็วอัปเดตทันที",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "ไม่สามารถใช้ตัวเลือกนี้ได้เนื่องจากตรวจพบม็อดที่เข้ากันไม่ได้!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "เร็ว",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "อัจฉริยะ",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "เร็ว",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "ฟานซี",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "ท่าทางธง",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "หมุนผ้าใบ/ธงไปยังตำแหน่งที่กำหนดไว้ล่วงหน้า"
+}

@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Ogólne",
+  "bbe.config.sodium.pagetext.optimizations" : "Optymalizacje",
+  "bbe.config.sodium.pagetext.animations" : "Animacje",
+  "bbe.config.sodium.pagetext.advanced" : "Zaawansowane",
+
+  "bbe.config.storage.main.optimize.master" : "Włącz BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Służy do włączania lub wyłączania BBE i wszystkich jego optymalizacji",
+
+  "bbe.config.storage.main.misc.shademode" : "Tryb cieniowania",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Wybierz metodę cieniowania dla zoptymalizowanych encji bloków BBE. Sodium może wyglądać lepiej, ponieważ stosuje okluzję otoczenia i mapy światła dla każdego rogu zamiast dla każdej ściany, ale może spowodować wyraźną różnicę przy przechodzeniu encji bloków między renderowaniem Vanilla a Sodium.",
+
+  "bbe.config.storage.main.optimize.chest" : "Zoptymalizuj skrzynię",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Służy do włączania lub wyłączania optymalizacji skrzyń",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Zoptymalizuj skrzynię Shulkera",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Służy do włączania lub wyłączania optymalizacji skrzyń Shulkera",
+
+  "bbe.config.storage.main.optimize.sign" : "Zoptymalizuj tabliczkę",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Służy do włączania lub wyłączania optymalizacji tabliczek",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Zoptymalizuj dekoracyjny dzban",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Służy do włączania lub wyłączania optymalizacji dekoracyjnych dzbanów",
+
+  "bbe.config.storage.main.optimize.banner" : "Zoptymalizuj sztandar",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Służy do włączania lub wyłączania optymalizacji sztandarów",
+
+  "bbe.config.storage.main.optimize.bell" :  "Zoptymalizuj dzwon",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Służy do włączania lub wyłączania optymalizacji dzwonów",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Zoptymalizuj posąg golema z miedzi",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Służy do włączania lub wyłączania optymalizacji posągu golema z miedzi",
+
+  "bbe.config.storage.main.optimize.shelf" : "Zoptymalizuj półkę",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Służy do włączania lub wyłączania optymalizacji półek",
+
+  "bbe.config.storage.main.optimize.campfire" : "Zoptymalizuj ognisko",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Służy do włączania lub wyłączania optymalizacji ognisk",
+
+  "bbe.config.storage.main.optimize.lectern" : "Zoptymalizuj pulpit",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Służy do włączania lub wyłączania optymalizacji pulpitów",
+
+  "bbe.config.storage.main.animation.chest" : "Animuj skrzynię",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Służy do włączania lub wyłączania animacji skrzyń",
+
+  "bbe.config.storage.main.animation.shulker" : "Animuj skrzynię Shulkera",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Służy do włączania lub wyłączania animacji skrzyń Shulkera",
+
+  "bbe.config.storage.main.animation.bell" : "Animuj dzwon",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Służy do włączania lub wyłączania animacji dzwonów",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Animuj dekoracyjny dzban",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Służy do włączania lub wyłączania animacji dekoracyjnych dzbanów",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Grafika sztandaru",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Określa, w którym przebiegu renderowania mają być rysowane sztandary (Szybkie = wycinanie, Fancy = półprzezroczyste)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Bożonarodzeniowa skrzynia",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Służy do włączania lub wyłączania bożonarodzeniowych tekstur skrzyń",
+
+  "bbe.config.storage.main.misc.render_passes" : "Dodatkowe przebiegi renderowania",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Określa, ile dodatkowych przebiegów utrzymywać encję bloku w stanie animacji po zakończeniu animacji",
+
+  "bbe.config.storage.main.misc.sign_text" : "Tekst tabliczki",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Służy do włączania lub wyłączania renderowania tekstu tabliczek",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Dystans renderowania tekstu tabliczki",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Określa, z jakiej odległości (w blokach) zacząć renderować tekst tabliczki",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Usuwanie tekstu tabliczki",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Pomija renderowanie tekstu po niewidocznej stronie. Służy do włączania lub wyłączania usuwania tylnych ścian tekstu tabliczki",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Harmonogram aktualizacji",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Określa, którego harmonogramu używać. Inteligentny aktualizuje encje bloków na podstawie kilku czynników, takich jak widoczność (bez bezpośrednich aktualizacji), a Szybki aktualizuje natychmiast",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Ta opcja jest niedostępna, ponieważ wykryto niekompatybilny mod!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Szybki",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Inteligentny",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Szybki",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fancy",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Poza sztandaru",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Obraca płótno/sztandar do ustawionej pozycji"
+}

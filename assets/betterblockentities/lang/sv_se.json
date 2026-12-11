@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Allmänt",
+  "bbe.config.sodium.pagetext.optimizations" : "Optimeringar",
+  "bbe.config.sodium.pagetext.animations" : "Animationer",
+  "bbe.config.sodium.pagetext.advanced" : "Avancerat",
+
+  "bbe.config.storage.main.optimize.master" : "Aktivera BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Används för att slå på eller stänga av BBE och alla dess optimeringar",
+
+  "bbe.config.storage.main.misc.shademode" : "Skuggningsläge",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Välj vilken skuggningsmetod som ska användas för BBE-optimerade blockentiteter. Sodium kan se bättre ut eftersom det tillämpar omgivningsocklusion och ljuskartor per hörn i stället för per yta, men det kan orsaka en tydlig skillnad när blockentiteter växlar mellan Vanilla- och Sodium-rendering.",
+
+  "bbe.config.storage.main.optimize.chest" : "Optimera kista",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Används för att slå på eller stänga av optimering av kistor",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Optimera shulkerlåda",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Används för att slå på eller stänga av optimering av shulkerlådor",
+
+  "bbe.config.storage.main.optimize.sign" : "Optimera skylt",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Används för att slå på eller stänga av optimering av skyltar",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Optimera dekorerad kruka",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Används för att slå på eller stänga av optimering av dekorerade krukor",
+
+  "bbe.config.storage.main.optimize.banner" : "Optimera banner",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Används för att slå på eller stänga av optimering av banners",
+
+  "bbe.config.storage.main.optimize.bell" :  "Optimera klocka",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Används för att slå på eller stänga av optimering av klockor",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Optimera koppargolemstaty",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Används för att slå på eller stänga av optimering av koppargolemstatyn",
+
+  "bbe.config.storage.main.optimize.shelf" : "Optimera hylla",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Används för att slå på eller stänga av optimering av hyllor",
+
+  "bbe.config.storage.main.optimize.campfire" : "Optimera lägereld",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Används för att slå på eller stänga av optimering av lägereldar",
+
+  "bbe.config.storage.main.optimize.lectern" : "Optimera predikstol",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Används för att slå på eller stänga av optimering av predikstolar",
+
+  "bbe.config.storage.main.animation.chest" : "Animera kista",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Används för att slå på eller stänga av animation av kistor",
+
+  "bbe.config.storage.main.animation.shulker" : "Animera shulkerlåda",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Används för att slå på eller stänga av animation av shulkerlådor",
+
+  "bbe.config.storage.main.animation.bell" : "Animera klocka",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Används för att slå på eller stänga av animation av klockor",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Animera dekorerad kruka",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Används för att slå på eller stänga av animation av dekorerade krukor",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Bannergrafik",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Avgör i vilket renderpass banners ska ritas (Snabb = cutout, Fancy = halvtransparent)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Julkista",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Används för att slå på eller stänga av jultexturer för kistor",
+
+  "bbe.config.storage.main.misc.render_passes" : "Extra renderpass",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Avgör hur många extra renderpass en blockentitet ska hållas i animerat tillstånd efter att animationen avslutats",
+
+  "bbe.config.storage.main.misc.sign_text" : "Skylttext",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Används för att slå på eller stänga av rendering av skylttext",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Renderavstånd för skylttext",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Avgör på vilket avstånd (i block) skylttext börjar renderas",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Borttagning av skylttext",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Hoppar över rendering av text på den sida som inte är synlig. Används för att slå på eller stänga av baksidesborttagning för skylttext",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Uppdateringsschemaläggare",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Avgör vilken schemaläggare som används. Smart uppdaterar blockentiteter baserat på flera faktorer som synlighet (inga direkta uppdateringar), medan Snabb uppdaterar omedelbart",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Det här alternativet är inte tillgängligt eftersom en inkompatibel mod upptäcktes!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Snabb",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Smart",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Snabb",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fancy",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Bannerpose",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Rotar bannerns duk/fana till en förinställd position"
+}

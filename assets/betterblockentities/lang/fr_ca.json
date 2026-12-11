@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Général",
+  "bbe.config.sodium.pagetext.optimizations" : "Optimisations",
+  "bbe.config.sodium.pagetext.animations" : "Animations",
+  "bbe.config.sodium.pagetext.advanced" : "Avancé",
+
+  "bbe.config.storage.main.optimize.master" : "Activer BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Permet d'activer ou de désactiver BBE et toutes ses optimisations",
+
+  "bbe.config.storage.main.misc.shademode" : "Mode d'ombrage",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Choisissez la méthode d'ombrage utilisée pour les entités de bloc optimisées par BBE. Sodium peut paraître meilleur car il applique l'occlusion ambiante et les cartes d'éclairage par coin plutôt que par face, mais cela peut créer une différence notable lorsque les entités de bloc passent du rendu Vanilla au rendu Sodium.",
+
+  "bbe.config.storage.main.optimize.chest" : "Optimiser le coffre",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Permet d'activer ou de désactiver l'optimisation des coffres",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Optimiser la boîte de Shulker",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Permet d'activer ou de désactiver l'optimisation des boîtes de Shulker",
+
+  "bbe.config.storage.main.optimize.sign" : "Optimiser le panneau",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Permet d'activer ou de désactiver l'optimisation des panneaux",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Optimiser le pot décoratif",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Permet d'activer ou de désactiver l'optimisation des pots décoratifs",
+
+  "bbe.config.storage.main.optimize.banner" : "Optimiser la bannière",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Permet d'activer ou de désactiver l'optimisation des bannières",
+
+  "bbe.config.storage.main.optimize.bell" :  "Optimiser la cloche",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Permet d'activer ou de désactiver l'optimisation des cloches",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Optimiser la statue de golem de cuivre",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Permet d'activer ou de désactiver l'optimisation de la statue de golem de cuivre",
+
+  "bbe.config.storage.main.optimize.shelf" : "Optimiser la tablette",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Permet d'activer ou de désactiver l'optimisation des tablettes",
+
+  "bbe.config.storage.main.optimize.campfire" : "Optimiser le feu de camp",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Permet d'activer ou de désactiver l'optimisation des feux de camp",
+
+  "bbe.config.storage.main.optimize.lectern" : "Optimiser le lutrin",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Permet d'activer ou de désactiver l'optimisation des lutrins",
+
+  "bbe.config.storage.main.animation.chest" : "Animer le coffre",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Permet d'activer ou de désactiver l'animation des coffres",
+
+  "bbe.config.storage.main.animation.shulker" : "Animer la boîte de Shulker",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Permet d'activer ou de désactiver l'animation des boîtes de Shulker",
+
+  "bbe.config.storage.main.animation.bell" : "Animer la cloche",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Permet d'activer ou de désactiver l'animation des cloches",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Animer le pot décoratif",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Permet d'activer ou de désactiver l'animation des pots décoratifs",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Graphismes de la bannière",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Détermine dans quel passage de rendu les bannières doivent être dessinées (Rapide = détourage, Fantaisie = translucide)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Coffre de Noël",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Permet d'activer ou de désactiver les textures de Noël des coffres",
+
+  "bbe.config.storage.main.misc.render_passes" : "Passages de rendu supplémentaires",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Détermine combien de passages supplémentaires maintenir une entité de bloc en état d'animation après la fin de l'animation",
+
+  "bbe.config.storage.main.misc.sign_text" : "Texte des panneaux",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Permet d'activer ou de désactiver le rendu du texte des panneaux",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Distance de rendu du texte des panneaux",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Détermine à quelle distance (en blocs) commencer à afficher le texte des panneaux",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Élimination du texte des panneaux",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Ignore le rendu du texte sur le côté non visible. Permet d'activer ou de désactiver l'élimination des faces arrière du texte des panneaux",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Planificateur de mises à jour",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Détermine le planificateur à utiliser. « Intelligent » met à jour les entités de bloc selon plusieurs facteurs comme la visibilité (aucune mise à jour directe), tandis que « Rapide » les met à jour immédiatement",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Cette option n'est pas disponible car un mod incompatible a été détecté !",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Rapide",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Intelligent",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Rapide",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fantaisie",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Pose de la bannière",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Fait pivoter la toile/le drapeau de la bannière vers une position prédéfinie"
+}

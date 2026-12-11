@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Γενικά",
+  "bbe.config.sodium.pagetext.optimizations" : "Βελτιστοποιήσεις",
+  "bbe.config.sodium.pagetext.animations" : "Κινούμενα σχέδια",
+  "bbe.config.sodium.pagetext.advanced" : "Σύνθετα",
+
+  "bbe.config.storage.main.optimize.master" : "Ενεργοποίηση BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση του BBE και όλων των βελτιστοποιήσεών του",
+
+  "bbe.config.storage.main.misc.shademode" : "Λειτουργία σκίασης",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Επιλέξτε τη μέθοδο σκίασης για τις βελτιστοποιημένες οντότητες μπλοκ του BBE. Το Sodium μπορεί να φαίνεται καλύτερο επειδή εφαρμόζει περιβαλλοντική απόκρυψη και χάρτες φωτός ανά γωνία αντί ανά έδρα, αλλά μπορεί να προκαλέσει αισθητή διαφορά όταν οι οντότητες μπλοκ μεταβαίνουν μεταξύ Vanilla και Sodium rendering.",
+
+  "bbe.config.storage.main.optimize.chest" : "Βελτιστοποίηση σεντουκιού",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση της βελτιστοποίησης των σεντουκιών",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Βελτιστοποίηση κουτιού Shulker",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση της βελτιστοποίησης των κουτιών Shulker",
+
+  "bbe.config.storage.main.optimize.sign" : "Βελτιστοποίηση πινακίδας",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση της βελτιστοποίησης των πινακίδων",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Βελτιστοποίηση διακοσμημένου δοχείου",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση της βελτιστοποίησης των διακοσμημένων δοχείων",
+
+  "bbe.config.storage.main.optimize.banner" : "Βελτιστοποίηση σημαίας",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση της βελτιστοποίησης των σημαιών",
+
+  "bbe.config.storage.main.optimize.bell" :  "Βελτιστοποίηση καμπάνας",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση της βελτιστοποίησης των καμπανών",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Βελτιστοποίηση αγάλματος χάλκινου γκολέμ",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση της βελτιστοποίησης του αγάλματος χάλκινου γκολέμ",
+
+  "bbe.config.storage.main.optimize.shelf" : "Βελτιστοποίηση ραφιού",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση της βελτιστοποίησης των ραφιών",
+
+  "bbe.config.storage.main.optimize.campfire" : "Βελτιστοποίηση φωτιάς κατασκήνωσης",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση της βελτιστοποίησης των φωτιών κατασκήνωσης",
+
+  "bbe.config.storage.main.optimize.lectern" : "Βελτιστοποίηση αναλόγιου",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση της βελτιστοποίησης των αναλογίων",
+
+  "bbe.config.storage.main.animation.chest" : "Κινούμενο σεντούκι",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση της κινούμενης εικόνας των σεντουκιών",
+
+  "bbe.config.storage.main.animation.shulker" : "Κινούμενο κουτί Shulker",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση της κινούμενης εικόνας των κουτιών Shulker",
+
+  "bbe.config.storage.main.animation.bell" : "Κινούμενη καμπάνα",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση της κινούμενης εικόνας των καμπανών",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Κινούμενο διακοσμημένο δοχείο",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση της κινούμενης εικόνας των διακοσμημένων δοχείων",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Γραφικά σημαίας",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Καθορίζει σε ποιο πέρασμα rendering θα σχεδιάζονται οι σημαίες (Γρήγορο = αποκοπή, Fancy = ημιδιαφανές)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Χριστουγεννιάτικο σεντούκι",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση των χριστουγεννιάτικων υφών των σεντουκιών",
+
+  "bbe.config.storage.main.misc.render_passes" : "Επιπλέον περάσματα rendering",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Καθορίζει πόσα επιπλέον περάσματα θα κρατούν την οντότητα μπλοκ σε κατάσταση κίνησης μετά τη λήξη της κινούμενης εικόνας",
+
+  "bbe.config.storage.main.misc.sign_text" : "Κείμενο πινακίδας",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση του rendering του κειμένου των πινακίδων",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Απόσταση rendering κειμένου πινακίδας",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Καθορίζει σε ποια απόσταση (σε μπλοκ) αρχίζει το rendering του κειμένου της πινακίδας",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Απόκρυψη κειμένου πινακίδας",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Παραλείπει το rendering του κειμένου στην πλευρά που δεν είναι ορατή. Χρησιμοποιείται για την ενεργοποίηση ή απενεργοποίηση της απόκρυψης οπίσθιων εδρών του κειμένου της πινακίδας",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Χρονοδρομολόγητος ενημερώσεων",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Καθορίζει ποιος χρονοδρομολόγητος θα χρησιμοποιηθεί. Το Έξυπνο ενημερώνει οντότητες μπλοκ με βάση διάφορους παράγοντες όπως η ορατότητα (χωρίς άμεσες ενημερώσεις), ενώ το Γρήγορο ενημερώνει αμέσως",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Η επιλογή αυτή δεν είναι διαθέσιμη επειδή εντοπίστηκε ασύμβατο mod!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Γρήγορο",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Έξυπνο",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Γρήγορο",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fancy",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Στάση σημαίας",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Περιστρέφει τον καμβά/τη σημαία σε προκαθορισμένη θέση"
+}

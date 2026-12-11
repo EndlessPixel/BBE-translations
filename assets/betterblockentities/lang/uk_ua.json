@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Загальне",
+  "bbe.config.sodium.pagetext.optimizations" : "Оптимізації",
+  "bbe.config.sodium.pagetext.animations" : "Анімації",
+  "bbe.config.sodium.pagetext.advanced" : "Додатково",
+
+  "bbe.config.storage.main.optimize.master" : "Увімкнути BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Використовується для вмикання та вимикання BBE і всіх його оптимізацій",
+
+  "bbe.config.storage.main.misc.shademode" : "Режим затінення",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Виберіть метод затінення для оптимізованих блок-об'єктів BBE. Sodium може виглядати краще, бо застосовує оклюзію навколишнього середовища та карти освітлення для кожного кута, а не для кожної грані, але може спричинити помітну різницю під час переходу блок-об'єктів між рендерингом Vanilla та Sodium.",
+
+  "bbe.config.storage.main.optimize.chest" : "Оптимізувати скриню",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Використовується для вмикання та вимикання оптимізації скринь",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Оптимізувати ящик Шалкера",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Використовується для вмикання та вимикання оптимізації ящиків Шалкера",
+
+  "bbe.config.storage.main.optimize.sign" : "Оптимізувати табличку",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Використовується для вмикання та вимикання оптимізації табличок",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Оптимізувати декоративний горщик",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Використовується для вмикання та вимикання оптимізації декоративних горщиків",
+
+  "bbe.config.storage.main.optimize.banner" : "Оптимізувати прапор",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Використовується для вмикання та вимикання оптимізації прапорів",
+
+  "bbe.config.storage.main.optimize.bell" :  "Оптимізувати дзвін",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Використовується для вмикання та вимикання оптимізації дзвонів",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Оптимізувати статую мідного голема",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Використовується для вмикання та вимикання оптимізації статуї мідного голема",
+
+  "bbe.config.storage.main.optimize.shelf" : "Оптимізувати полицю",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Використовується для вмикання та вимикання оптимізації полиць",
+
+  "bbe.config.storage.main.optimize.campfire" : "Оптимізувати багаття",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Використовується для вмикання та вимикання оптимізації багать",
+
+  "bbe.config.storage.main.optimize.lectern" : "Оптимізувати аналой",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Використовується для вмикання та вимикання оптимізації аналоїв",
+
+  "bbe.config.storage.main.animation.chest" : "Анімувати скриню",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Використовується для вмикання та вимикання анімації скринь",
+
+  "bbe.config.storage.main.animation.shulker" : "Анімувати ящик Шалкера",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Використовується для вмикання та вимикання анімації ящиків Шалкера",
+
+  "bbe.config.storage.main.animation.bell" : "Анімувати дзвін",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Використовується для вмикання та вимикання анімації дзвонів",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Анімувати декоративний горщик",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Використовується для вмикання та вимикання анімації декоративних горщиків",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Графіка прапора",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Визначає, у якому проході рендерингу мають відображатися прапори (Швидко = відсічення, Яскраво = напівпрозорість)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Різдвяна скриня",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Використовується для вмикання та вимикання різдвяних текстур скринь",
+
+  "bbe.config.storage.main.misc.render_passes" : "Додаткові проходи рендерингу",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Визначає, скільки додаткових проходів тримати блок-об'єкт у стані анімації після завершення анімації",
+
+  "bbe.config.storage.main.misc.sign_text" : "Текст таблички",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Використовується для вмикання та вимикання рендерингу тексту табличок",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Відстань рендерингу тексту таблички",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Визначає, з якої відстані (у блоках) починати рендеринг тексту таблички",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Відсічення тексту таблички",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Пропускає рендеринг тексту на невидимому боці. Використовується для вмикання та вимикання відсічення задньої грані тексту таблички",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Планувальник оновлень",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Визначає, який планувальник використовувати. «Розумний» оновлює блок-об'єкти на основі кількох факторів, як-от видимість (без прямих оновлень), а «Швидкий» оновлює одразу",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Цей параметр недоступний, оскільки виявлено несумісний мод!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Швидко",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Розумний",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Швидко",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Яскраво",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Поза прапора",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Повертає полотно/прапор до попередньо заданого положення"
+}

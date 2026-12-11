@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "Chung",
+  "bbe.config.sodium.pagetext.optimizations" : "Tối ưu hóa",
+  "bbe.config.sodium.pagetext.animations" : "Hoạt ảnh",
+  "bbe.config.sodium.pagetext.advanced" : "Nâng cao",
+
+  "bbe.config.storage.main.optimize.master" : "Bật BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "Dùng để bật hoặc tắt BBE và tất cả các tối ưu hóa của nó",
+
+  "bbe.config.storage.main.misc.shademode" : "Chế độ đổ bóng",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "Chọn phương pháp đổ bóng cho thực thể khối được tối ưu bởi BBE. Sodium có thể trông đẹp hơn vì áp dụng occlusion môi trường và lightmap theo từng góc thay vì từng mặt, nhưng có thể gây khác biệt rõ rệt khi thực thể khối chuyển đổi giữa kết xuất Vanilla và Sodium.",
+
+  "bbe.config.storage.main.optimize.chest" : "Tối ưu rương",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "Dùng để bật hoặc tắt tối ưu rương",
+
+  "bbe.config.storage.main.optimize.shulker" :  "Tối ưu hộp Shulker",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "Dùng để bật hoặc tắt tối ưu hộp Shulker",
+
+  "bbe.config.storage.main.optimize.sign" : "Tối ưu biển báo",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "Dùng để bật hoặc tắt tối ưu biển báo",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "Tối ưu bình gốm trang trí",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Dùng để bật hoặc tắt tối ưu bình gốm trang trí",
+
+  "bbe.config.storage.main.optimize.banner" : "Tối ưu cờ",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "Dùng để bật hoặc tắt tối ưu cờ",
+
+  "bbe.config.storage.main.optimize.bell" :  "Tối ưu chuông",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "Dùng để bật hoặc tắt tối ưu chuông",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "Tối ưu tượng golem đồng",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Dùng để bật hoặc tắt tối ưu tượng golem đồng",
+
+  "bbe.config.storage.main.optimize.shelf" : "Tối ưu kệ",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "Dùng để bật hoặc tắt tối ưu kệ",
+
+  "bbe.config.storage.main.optimize.campfire" : "Tối ưu lửa trại",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "Dùng để bật hoặc tắt tối ưu lửa trại",
+
+  "bbe.config.storage.main.optimize.lectern" : "Tối ưu bục đọc",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "Dùng để bật hoặc tắt tối ưu bục đọc",
+
+  "bbe.config.storage.main.animation.chest" : "Hoạt ảnh rương",
+  "bbe.config.storage.main.animation.chest.tooltip" : "Dùng để bật hoặc tắt hoạt ảnh rương",
+
+  "bbe.config.storage.main.animation.shulker" : "Hoạt ảnh hộp Shulker",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "Dùng để bật hoặc tắt hoạt ảnh hộp Shulker",
+
+  "bbe.config.storage.main.animation.bell" : "Hoạt ảnh chuông",
+  "bbe.config.storage.main.animation.bell.tooltip" : "Dùng để bật hoặc tắt hoạt ảnh chuông",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "Hoạt ảnh bình gốm trang trí",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Dùng để bật hoặc tắt hoạt ảnh bình gốm trang trí",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "Đồ họa cờ",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Quyết định cờ được vẽ trong pass kết xuất nào (Nhanh = cắt, Fancy = bán trong suốt)",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "Rương Giáng sinh",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Dùng để bật hoặc tắt kết cấu Giáng sinh cho rương",
+
+  "bbe.config.storage.main.misc.render_passes" : "Pass kết xuất bổ sung",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "Quyết định giữ bao nhiêu pass bổ sung để thực thể khối ở trạng thái hoạt ảnh sau khi hoạt ảnh kết thúc",
+
+  "bbe.config.storage.main.misc.sign_text" : "Chữ trên biển báo",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "Dùng để bật hoặc tắt kết xuất chữ trên biển báo",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "Khoảng cách kết xuất chữ biển báo",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Quyết định khoảng cách (tính bằng khối) bắt đầu kết xuất chữ trên biển báo",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "Loại bỏ chữ biển báo",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Bỏ qua việc vẽ chữ ở mặt không nhìn thấy. Dùng để bật hoặc tắt loại bỏ mặt sau của chữ biển báo",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "Bộ lập lịch cập nhật",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Quyết định bộ lập lịch dùng. Thông minh cập nhật thực thể khối dựa trên nhiều yếu tố như tầm nhìn (không cập nhật trực tiếp), còn Nhanh cập nhật ngay lập tức",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Tùy chọn này không khả dụng vì đã phát hiện mod không tương thích!",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Nhanh",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Thông minh",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Nhanh",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Fancy",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
+
+  "bbe.config.storage.main.misc.banner_pose" : "Tư thế cờ",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Xoay vải/cờ đến vị trí đã đặt trước"
+}

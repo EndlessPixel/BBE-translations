@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "總綱",
+  "bbe.config.sodium.pagetext.optimizations" : "省機之術",
+  "bbe.config.sodium.pagetext.animations" : "動畫",
+  "bbe.config.sodium.pagetext.advanced" : "深微",
+
+  "bbe.config.storage.main.optimize.master" : "啟用 BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "用以開關 BBE 及其諸般省機之術",
+
+  "bbe.config.storage.main.misc.shademode" : "明暗之法",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "擇 BBE 所治方塊實體之明暗法。Sodium 逐角施環境遮蔽與光照貼圖，不逐面為之，故或較妍；然方塊實體於原版與 Sodium 繪法間遷易時，或現顯然之異。",
+
+  "bbe.config.storage.main.optimize.chest" : "治箱櫃",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "用以開關箱櫃省機之術",
+
+  "bbe.config.storage.main.optimize.shulker" :  "治潜影匣",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "用以開關潜影匣省機之術",
+
+  "bbe.config.storage.main.optimize.sign" : "治告示木牌",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "用以開關告示木牌省機之術",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "治飾紋陶罐",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "用以開關飾紋陶罐省機之術",
+
+  "bbe.config.storage.main.optimize.banner" : "治旗幟",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "用以開關旗幟省機之術",
+
+  "bbe.config.storage.main.optimize.bell" :  "治鐘",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "用以開關鐘省機之術",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "治銅傀儡像",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "用以開關銅傀儡像省機之術",
+
+  "bbe.config.storage.main.optimize.shelf" : "治置物架",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "用以開關置物架省機之術",
+
+  "bbe.config.storage.main.optimize.campfire" : "治營火",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "用以開關營火省機之術",
+
+  "bbe.config.storage.main.optimize.lectern" : "治講台",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "用以開關講台省機之術",
+
+  "bbe.config.storage.main.animation.chest" : "箱櫃動畫",
+  "bbe.config.storage.main.animation.chest.tooltip" : "用以開關箱櫃動畫",
+
+  "bbe.config.storage.main.animation.shulker" : "潜影匣動畫",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "用以開關潜影匣動畫",
+
+  "bbe.config.storage.main.animation.bell" : "鐘動畫",
+  "bbe.config.storage.main.animation.bell.tooltip" : "用以開關鐘動畫",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "飾紋陶罐動畫",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "用以開關飾紋陶罐動畫",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "旗幟繪事",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "定旗幟當入何繪染之序：（速 = 裁切），（華 = 半透）",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "聖誕箱櫃",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "用以開關箱櫃之聖誕紋飾",
+
+  "bbe.config.storage.main.misc.render_passes" : "餘繪之序",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "定動畫既竟，留方塊實體於動畫之態幾餘繪之序",
+
+  "bbe.config.storage.main.misc.sign_text" : "牌上文字",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "用以開關牌上文字之繪",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "牌文繪距",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "定自幾許（以格計）始繪牌上文字",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "牌文背面之汰",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "凡不可見之面，略其牌文不繪。用以開關牌文背面之汰",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "更新之序",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "定用何更新之序：智者視可見與諸端而行（不直更之），速者即時更之",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "以察不相容之 mod 故，此法不可用！",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "速",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "智",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "速",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "華",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "原版",
+
+  "bbe.config.storage.main.misc.banner_pose" : "旗幟之態",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "轉旗幟之布/旗至先定之位"
+}

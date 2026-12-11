@@ -1,0 +1,88 @@
+{
+  "bbe.config.sodium.pagetext.general" : "一般",
+  "bbe.config.sodium.pagetext.optimizations" : "最佳化",
+  "bbe.config.sodium.pagetext.animations" : "動畫",
+  "bbe.config.sodium.pagetext.advanced" : "進階",
+
+  "bbe.config.storage.main.optimize.master" : "啟用 BBE",
+  "bbe.config.storage.main.optimize.master.tooltip" : "用於開啟或關閉 BBE 及其所有最佳化功能",
+
+  "bbe.config.storage.main.misc.shademode" : "著色模式",
+  "bbe.config.storage.main.misc.shademode.tooltip" : "選擇 BBE 最佳化方塊實體所使用的著色方式。Sodium 可能看起來較佳，因為它逐角而非逐面套用環境光遮蔽與光照貼圖；但當方塊實體在原版與 Sodium 渲染間切換時，可能出現明顯差異。",
+
+  "bbe.config.storage.main.optimize.chest" : "最佳化箱子",
+  "bbe.config.storage.main.optimize.chest.tooltip" : "用於開啟或關閉箱子最佳化",
+
+  "bbe.config.storage.main.optimize.shulker" :  "最佳化潜影箱",
+  "bbe.config.storage.main.optimize.shulker.tooltip" : "用於開啟或關閉潜影箱最佳化",
+
+  "bbe.config.storage.main.optimize.sign" : "最佳化告示牌",
+  "bbe.config.storage.main.optimize.sign.tooltip" : "用於開啟或關閉告示牌最佳化",
+
+  "bbe.config.storage.main.optimize.decoratedpot" : "最佳化裝飾陶罐",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "用於開啟或關閉裝飾陶罐最佳化",
+
+  "bbe.config.storage.main.optimize.banner" : "最佳化旗幟",
+  "bbe.config.storage.main.optimize.banner.tooltip" : "用於開啟或關閉旗幟最佳化",
+
+  "bbe.config.storage.main.optimize.bell" :  "最佳化鐘",
+  "bbe.config.storage.main.optimize.bell.tooltip" : "用於開啟或關閉鐘最佳化",
+
+  "bbe.config.storage.main.optimize.copper_golem_statue" : "最佳化銅傀儡雕像",
+  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "用於開啟或關閉銅傀儡雕像最佳化",
+
+  "bbe.config.storage.main.optimize.shelf" : "最佳化置物架",
+  "bbe.config.storage.main.optimize.shelf.tooltip" : "用於開啟或關閉置物架最佳化",
+
+  "bbe.config.storage.main.optimize.campfire" : "最佳化營火",
+  "bbe.config.storage.main.optimize.campfire.tooltip" : "用於開啟或關閉營火最佳化",
+
+  "bbe.config.storage.main.optimize.lectern" : "最佳化講台",
+  "bbe.config.storage.main.optimize.lectern.tooltip" : "用於開啟或關閉講台最佳化",
+
+  "bbe.config.storage.main.animation.chest" : "箱子動畫",
+  "bbe.config.storage.main.animation.chest.tooltip" : "用於開啟或關閉箱子動畫",
+
+  "bbe.config.storage.main.animation.shulker" : "潜影箱動畫",
+  "bbe.config.storage.main.animation.shulker.tooltip" : "用於開啟或關閉潜影箱動畫",
+
+  "bbe.config.storage.main.animation.bell" : "鐘動畫",
+  "bbe.config.storage.main.animation.bell.tooltip" : "用於開啟或關閉鐘動畫",
+
+  "bbe.config.storage.main.animation.decoratedpot" : "裝飾陶罐動畫",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "用於開啟或關閉裝飾陶罐動畫",
+
+  "bbe.config.storage.main.misc.banner_graphics" : "旗幟渲染",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "決定旗幟使用哪個渲染通道：（快速 = 裁切），（精緻 = 半透明）",
+
+  "bbe.config.storage.main.misc.christmas_chest" : "聖誕箱子",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "用於開啟或關閉箱子的聖誕材質",
+
+  "bbe.config.storage.main.misc.render_passes" : "額外渲染通道",
+  "bbe.config.storage.main.misc.render_passes.tooltip" : "決定動畫結束後，讓方塊實體保持動畫狀態的額外渲染通道數量",
+
+  "bbe.config.storage.main.misc.sign_text" : "告示牌文字",
+  "bbe.config.storage.main.misc.sign_text.tooltip" : "用於開啟或關閉告示牌文字渲染",
+
+  "bbe.config.storage.main.misc.sign_text_distance" : "告示牌文字渲染距離",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "決定從多遠距離（格）開始渲染告示牌文字",
+
+  "bbe.config.storage.main.misc.sign_text_culling" : "告示牌文字剔除",
+  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "跳過渲染不可見一側的告示牌文字。用於開啟或關閉告示牌文字背面剔除",
+
+  "bbe.config.storage.main.misc.update_scheduler" : "更新排程器",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "決定使用哪種更新排程器：智慧會根據可見性等多個因素更新方塊實體（不直接更新），而快速會立即更新",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "由於偵測到不相容的模組，此選項不可用！",
+
+  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "快速",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "智慧",
+
+  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "快速",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "精緻",
+
+  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
+  "bbe.config.storage.main.misc.shademode.type.vanilla" : "原版",
+
+  "bbe.config.storage.main.misc.banner_pose" : "旗幟姿態",
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "將旗幟畫布/旗面旋轉至預設位置"
+}
