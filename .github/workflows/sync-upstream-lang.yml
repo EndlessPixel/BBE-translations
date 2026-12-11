@@ -1,0 +1,87 @@
+name: Sync upstream BBE translations
+
+# 触发方式：
+#  1) 定时轮询——每 24 小时同步一次（UTC 00:00）
+#  2) workflow_dispatch——手动点一下就同步
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+# 同一时间只允许一个同步在跑，避免并发写冲突
+concurrency:
+  group: sync-upstream-lang
+  cancel-in-progress: true
+
+permissions:
+  contents: write # 需要写权限来提交同步下来的文件
+
+env:
+  # 上游仓库与分支
+  UPSTREAM_REPO: EdeenMC/betterblockentities
+  UPSTREAM_BRANCH: main
+  # 上游文件绝对路径（仓库根算起）
+  UPSTREAM_DIR: common/src/main/resources/assets/betterblockentities/lang
+  # 只同步这三个文件
+  FILES: en_us.json pt_br.json ru_ru.json sv_se.json
+  # 本仓库落地目录（资源包命名空间路径）
+  DEST_DIR: assets/betterblockentities/lang
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout this repo
+        uses: actions/checkout@v4
+
+      - name: Download upstream lang files
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$DEST_DIR"
+          changed=0
+          for f in $FILES; do
+            url="https://raw.githubusercontent.com/${UPSTREAM_REPO}/${UPSTREAM_BRANCH}/${UPSTREAM_DIR}/${f}"
+            echo "==> fetching $url"
+            if ! curl -fsSL "$url" -o "$DEST_DIR/$f"; then
+              echo "::warning::failed to fetch $f (skipped)"
+              continue
+            fi
+            # 校验是合法 JSON，避免把 404 页面当内容提交
+            if ! python3 -m json.tool "$DEST_DIR/$f" >/dev/null 2>&1; then
+              echo "::warning::$f is not valid JSON (skipped)"
+              rm -f "$DEST_DIR/$f"
+              continue
+            fi
+            # 若与已提交版本不同，视为有变更
+            if git diff --quiet -- "$DEST_DIR/$f" 2>/dev/null; then
+              echo "   $f unchanged"
+            else
+              echo "   $f updated"
+              changed=1
+            fi
+          done
+          echo "changed=$changed" >> "$GITHUB_OUTPUT"
+        id: sync
+
+      - name: Commit & push if changed
+        if: steps.sync.outputs.changed == '1'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DEST_DIR"
+          git commit -m "chore: sync BBE lang files from ${UPSTREAM_REPO}@${UPSTREAM_BRANCH}" \
+                     -m "Triggered by: ${GITHUB_EVENT_NAME} (run ${GITHUB_RUN_NUMBER})"
+          git push
+          echo "✅ pushed changes"
+
+      - name: No changes
+        if: steps.sync.outputs.changed != '1'
+        run: echo "nothing to sync, upstream identical."
+
+# ─────────────────────────────────────────────────────────────
+# 说明：
+# 本工作流不依赖上游仓库配合，每 24 小时轮询一次上游 lang 文件。
+# 也可通过 workflow_dispatch 手动触发同步。
+# ─────────────────────────────────────────────────────────────
