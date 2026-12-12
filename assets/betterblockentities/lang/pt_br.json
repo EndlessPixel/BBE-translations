@@ -1,88 +1,61 @@
 {
-  "bbe.config.sodium.pagetext.general" : "Geral",
-  "bbe.config.sodium.pagetext.optimizations" : "Otimizações",
-  "bbe.config.sodium.pagetext.animations" : "Animações",
-  "bbe.config.sodium.pagetext.advanced" : "Avançado",
+  "bbe.config.sodium.pagetext": "Configuração BBE",
 
-  "bbe.config.storage.main.optimize.master" : "Ativar BBE",
-  "bbe.config.storage.main.optimize.master.tooltip" : "Usado para ativar ou desativar o BBE e todas as suas otimizações",
+  "bbe.config.storage.main.optimize.master": "Habilitar BBE",
+  "bbe.config.storage.main.optimize.master.tooltip": "Usado para Ativar ou Desativar BBE e todas as suas otimizações",
 
-  "bbe.config.storage.main.misc.shademode" : "Modo de sombreamento",
-  "bbe.config.storage.main.misc.shademode.tooltip" : "Escolha qual método de sombreamento usar nas entidades de bloco otimizadas pelo BBE. O Sodium pode parecer melhor porque aplica oclusão ambiente e mapas de luz por canto em vez de por face, mas pode causar uma diferença perceptível quando as entidades de bloco alternam entre a renderização Vanilla e a do Sodium.",
+  "bbe.config.storage.main.optimize.chest": "Otimizar Baú",
+  "bbe.config.storage.main.optimize.chest.tooltip": "Usado para Ativar ou Desativar as otimizações de baú",
 
-  "bbe.config.storage.main.optimize.chest" : "Otimizar baú",
-  "bbe.config.storage.main.optimize.chest.tooltip" : "Usado para ativar ou desativar a otimização de baús",
+  "bbe.config.storage.main.optimize.shulker": "Otimizar caixa de Shulker",
+  "bbe.config.storage.main.optimize.shulker.tooltip": "Usado para Ativar ou Desativar as otimizações da caixa de Shulker",
 
-  "bbe.config.storage.main.optimize.shulker" :  "Otimizar caixa de Shulker",
-  "bbe.config.storage.main.optimize.shulker.tooltip" : "Usado para ativar ou desativar a otimização de caixas de Shulker",
+  "bbe.config.storage.main.optimize.sign": "Otimizar Placa",
+  "bbe.config.storage.main.optimize.sign.tooltip": "Usado para Ativar ou Desativar as otimizações de placa",
 
-  "bbe.config.storage.main.optimize.sign" : "Otimizar placa",
-  "bbe.config.storage.main.optimize.sign.tooltip" : "Usado para ativar ou desativar a otimização de placas",
+  "bbe.config.storage.main.optimize.decoratedpot": "Optimizar Vaso Decorado",
+  "bbe.config.storage.main.optimize.decoratedpot.tooltip": "Usado para Ativar ou Desativar as otimizações de Vaso Decorado",
 
-  "bbe.config.storage.main.optimize.decoratedpot" : "Otimizar vaso decorado",
-  "bbe.config.storage.main.optimize.decoratedpot.tooltip" : "Usado para ativar ou desativar a otimização de vasos decorados",
+  "bbe.config.storage.main.optimize.banner": "Otimizar Estandarte",
+  "bbe.config.storage.main.optimize.banner.tooltip": "Usado para Ativar ou Desativar as otimizações de Estandarte",
 
-  "bbe.config.storage.main.optimize.banner" : "Otimizar bandeira",
-  "bbe.config.storage.main.optimize.banner.tooltip" : "Usado para ativar ou desativar a otimização de bandeiras",
+  "bbe.config.storage.main.optimize.bell": "Otimizar Sino",
+  "bbe.config.storage.main.optimize.bell.tooltip": "Usado para Ativar ou Desativar as otimizações de Sino",
 
-  "bbe.config.storage.main.optimize.bell" :  "Otimizar sino",
-  "bbe.config.storage.main.optimize.bell.tooltip" : "Usado para ativar ou desativar a otimização de sinos",
+  "bbe.config.storage.main.animation.chest": "Animar Baú",
+  "bbe.config.storage.main.animation.chest.tooltip": "Usado para Ativar ou Desativar as animações de Baú",
 
-  "bbe.config.storage.main.optimize.copper_golem_statue" : "Otimizar estátua de golem de cobre",
-  "bbe.config.storage.main.optimize.copper_golem_statue.tooltip" : "Usado para ativar ou desativar a otimização da estátua de golem de cobre",
+  "bbe.config.storage.main.animation.shulker": "Animar Caixa de Shulker",
+  "bbe.config.storage.main.animation.shulker.tooltip": "Usado para Ativar ou Desativar as animações de Caixa de Shulker",
 
-  "bbe.config.storage.main.optimize.shelf" : "Otimizar prateleira",
-  "bbe.config.storage.main.optimize.shelf.tooltip" : "Usado para ativar ou desativar a otimização de prateleiras",
+  "bbe.config.storage.main.animation.bell": "Animar Sino",
+  "bbe.config.storage.main.animation.bell.tooltip": "Usado para Ativar ou Desativar as animações de Sino",
 
-  "bbe.config.storage.main.optimize.campfire" : "Otimizar fogueira",
-  "bbe.config.storage.main.optimize.campfire.tooltip" : "Usado para ativar ou desativar a otimização de fogueiras",
+  "bbe.config.storage.main.animation.decoratedpot": "Animar Vaso Decorado",
+  "bbe.config.storage.main.animation.decoratedpot.tooltip": "Usado para Ativar ou Desativar as animações de Vaso Decorado",
 
-  "bbe.config.storage.main.optimize.lectern" : "Otimizar estante de leitura",
-  "bbe.config.storage.main.optimize.lectern.tooltip" : "Usado para ativar ou desativar a otimização de estantes de leitura",
+  "bbe.config.storage.main.misc.banner_graphics": "Gráficos do Estandarte",
+  "bbe.config.storage.main.misc.banner_graphics.tooltip": "Define qual o tipo de passe de renderização os estandartes serão renderizados (Rápido = recorte, Elegante = translúcido)",
 
-  "bbe.config.storage.main.animation.chest" : "Animar baú",
-  "bbe.config.storage.main.animation.chest.tooltip" : "Usado para ativar ou desativar a animação de baús",
+  "bbe.config.storage.main.misc.banner_graphics.type.fast": "Rápido",
+  "bbe.config.storage.main.misc.banner_graphics.type.fancy": "Elegante",
 
-  "bbe.config.storage.main.animation.shulker" : "Animar caixa de Shulker",
-  "bbe.config.storage.main.animation.shulker.tooltip" : "Usado para ativar ou desativar a animação de caixas de Shulker",
+  "bbe.config.storage.main.misc.christmas_chest": "Baú de Natal",
+  "bbe.config.storage.main.misc.christmas_chest.tooltip": "Usado para Ativar ou Desativar as texturas de Natal para baús",
 
-  "bbe.config.storage.main.animation.bell" : "Animar sino",
-  "bbe.config.storage.main.animation.bell.tooltip" : "Usado para ativar ou desativar a animação de sinos",
+  "bbe.config.storage.main.misc.render_passes": "Passes de Renderização Extras",
+  "bbe.config.storage.main.misc.render_passes.tooltip": "Decide quantos passes de renderização extras as entidades de bloco manterão em seu estado de animação após o término da animação",
 
-  "bbe.config.storage.main.animation.decoratedpot" : "Animar vaso decorado",
-  "bbe.config.storage.main.animation.decoratedpot.tooltip" : "Usado para ativar ou desativar a animação de vasos decorados",
+  "bbe.config.storage.main.misc.sign_text": "Texto da Placa",
+  "bbe.config.storage.main.misc.sign_text.tooltip": "Usado para Ativar ou Desativar a renderização do texto da placa",
 
-  "bbe.config.storage.main.misc.banner_graphics" : "Gráficos da bandeira",
-  "bbe.config.storage.main.misc.banner_graphics.tooltip" : "Define em qual passagem de renderização as bandeiras devem ser desenhadas (Rápido = recorte, Elegante = translúcido)",
+  "bbe.config.storage.main.misc.sign_text_distance": "Distância de renderização do texto da Placa",
+  "bbe.config.storage.main.misc.sign_text_distance.tooltip": "Decide a que distância (em blocos) começar a renderizar o texto da placa",
 
-  "bbe.config.storage.main.misc.christmas_chest" : "Baú de Natal",
-  "bbe.config.storage.main.misc.christmas_chest.tooltip" : "Usado para ativar ou desativar as texturas de Natal dos baús",
+  "bbe.config.storage.main.misc.update_scheduler": "Agendador de Atualizações",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip": "Determina qual agendador de atualização usar, Inteligente atualiza entidades de blocos com base em vários fatores como visibilidade (sem atualizações instantâneas) enquanto Rápido atualiza imediatamente",
+  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Esta opção não está disponível porque o mod EMF está carregado!",
 
-  "bbe.config.storage.main.misc.render_passes" : "Passagens de renderização extras",
-  "bbe.config.storage.main.misc.render_passes.tooltip" : "Define quantas passagens extras manter uma entidade de bloco no estado animado após o término da animação",
-
-  "bbe.config.storage.main.misc.sign_text" : "Texto da placa",
-  "bbe.config.storage.main.misc.sign_text.tooltip" : "Usado para ativar ou desativar a renderização do texto da placa",
-
-  "bbe.config.storage.main.misc.sign_text_distance" : "Distância de renderização do texto da placa",
-  "bbe.config.storage.main.misc.sign_text_distance.tooltip" : "Define a que distância (em blocos) começar a renderizar o texto da placa",
-
-  "bbe.config.storage.main.misc.sign_text_culling" : "Eliminação do texto da placa",
-  "bbe.config.storage.main.misc.sign_text_culling.tooltip" : "Ignora a renderização do texto no lado que não está visível. Usado para ativar ou desativar a eliminação de faces traseiras do texto da placa",
-
-  "bbe.config.storage.main.misc.update_scheduler" : "Agendador de atualizações",
-  "bbe.config.storage.main.misc.update_scheduler.tooltip" : "Define qual agendador usar. Inteligente atualiza as entidades de bloco com base em vários fatores, como visibilidade (sem atualizações diretas), enquanto Rápido atualiza imediatamente",
-  "bbe.config.storage.main.misc.update_scheduler.tooltip_notavailable" : "Esta opção não está disponível porque foi detectado um mod incompatível!",
-
-  "bbe.config.storage.main.misc.update_scheduler.type.fast" : "Rápido",
-  "bbe.config.storage.main.misc.update_scheduler.type.smart" : "Inteligente",
-
-  "bbe.config.storage.main.misc.banner_graphics.type.fast" : "Rápido",
-  "bbe.config.storage.main.misc.banner_graphics.type.fancy" : "Elegante",
-
-  "bbe.config.storage.main.misc.shademode.type.sodium" : "Sodium",
-  "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
-
-  "bbe.config.storage.main.misc.banner_pose" : "Posição da bandeira",
-  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Gira a tela/a bandeira para uma posição predefinida"
+  "bbe.config.storage.main.misc.update_scheduler.type.fast": "Rápido",
+  "bbe.config.storage.main.misc.update_scheduler.type.smart": "Inteligente"
 }
